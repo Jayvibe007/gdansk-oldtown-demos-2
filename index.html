@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27><rect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230c0f14%27/><text x=%2716%27 y=%2722%27 text-anchor=%27middle%27 font-size=%2718%27 fill=%27%23eab308%27>G</text></svg>" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gdańsk Old Town Hospitality Demos — Batch 2 (Ranks 6–10) | Pitch Showcase Hub</title>
+  <meta name="description" content="Executive Pitch Showcase Hub for Batch 2 (Ranks 6–10) Gdańsk Old Town restaurant demo websites, verified audit findings, lane competitor notes, and inbound GDN flight + road audience strategy." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0c0f14;
+      --surface: #141922;
+      --surface-2: #1b2230;
+      --border: rgba(255, 255, 255, 0.1);
+      --gold: #eab308;
+      --gold-soft: #fde047;
+      --emerald: #34d399;
+      --rose: #fb7185;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --serif: 'Instrument Serif', Georgia, serif;
+      --sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { overflow-x: hidden; }
+    body {
+      margin: 0; font-family: var(--sans); background: var(--bg); color: var(--text);
+      line-height: 1.55; overflow-x: hidden;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 18px; }
+    header {
+      padding: 52px 0 42px;
+      background: radial-gradient(circle at 82% 10%, rgba(234, 179, 8, 0.15), transparent 45%), var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(234, 179, 8, 0.12); border: 1px solid rgba(234, 179, 8, 0.35);
+      color: var(--gold-soft); padding: 5px 12px; border-radius: 999px;
+      font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+    }
+    h1 {
+      font-family: var(--serif); font-size: clamp(38px, 6vw, 64px); font-weight: 400;
+      line-height: 1.04; margin: 16px 0 14px;
+    }
+    header p.lead { color: var(--muted); max-width: 720px; font-size: 16px; margin: 0 0 26px; }
+    .kpi-strip {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;
+    }
+    @media (min-width: 760px) { .kpi-strip { grid-template-columns: repeat(4, 1fr); } }
+    .kpi {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+    }
+    .kpi strong { display: block; font-size: 24px; color: var(--gold-soft); }
+    .kpi span { font-size: 12px; color: var(--muted); }
+
+    section { padding: 48px 0; }
+    h2.sec-title { font-family: var(--serif); font-size: 36px; font-weight: 400; margin: 0 0 8px; }
+    p.sec-sub { color: var(--muted); margin: 0 0 24px; font-size: 14px; }
+
+    .corridor-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 820px) { .corridor-grid { grid-template-columns: 1fr 1fr; } }
+    .corridor-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px;
+    }
+    .corridor-card h3 { margin: 0 0 12px; font-size: 15px; color: var(--gold-soft); text-transform: uppercase; letter-spacing: 0.08em; }
+    .corridor-card ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; font-size: 13px; color: #cbd5e1; }
+
+    .prospect-list { display: grid; gap: 22px; }
+    .p-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px;
+      display: grid; grid-template-columns: 1fr; gap: 20px;
+    }
+    @media (min-width: 900px) { .p-card { grid-template-columns: 1.1fr 0.9fr; } }
+    .p-top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 8px; }
+    .rank-badge {
+      background: var(--gold); color: #0c0f14; font-weight: 800; font-size: 12px;
+      padding: 3px 9px; border-radius: 6px;
+    }
+    .score-badge {
+      background: rgba(52, 211, 153, 0.14); color: var(--emerald); border: 1px solid rgba(52, 211, 153, 0.3);
+      font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 6px;
+    }
+    .p-card h3 { font-family: var(--serif); font-size: 32px; font-weight: 400; margin: 4px 0 6px; }
+    .p-meta { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .issue-box {
+      background: rgba(251, 113, 133, 0.08); border: 1px solid rgba(251, 113, 133, 0.25);
+      border-radius: 10px; padding: 12px 14px; font-size: 13px; color: #fecdd3; margin-bottom: 16px;
+    }
+    .btn-demo {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--gold); color: #0c0f14; font-weight: 700; font-size: 14px;
+      padding: 11px 20px; border-radius: 8px; text-decoration: none;
+    }
+    .btn-demo:hover { background: var(--gold-soft); }
+
+    .comp-panel {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 18px;
+      font-size: 13px;
+    }
+    .comp-panel h4 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-soft); }
+    .comp-panel ul { margin: 0 0 12px; padding-left: 18px; color: #cbd5e1; display: grid; gap: 6px; }
+    .aud-fit { padding-top: 10px; border-top: 1px solid var(--border); color: #93c5fd; font-size: 12.5px; }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 28px 0; color: var(--muted); font-size: 12.5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="pill">Batch 2 Pitch Showcase Hub • Ranks 6–10 • Dec 2026</div>
+      <h1>Gdańsk Old Town Hospitality Demos</h1>
+      <p class="lead">Five bespoke, mobile-first concept websites built for high-review Gdańsk Old Town venues with broken, slow, or missing web presences — backed by live competitor analysis in each lane and verified GDN flight &amp; road visitor corridors.</p>
+      <div class="kpi-strip">
+        <div class="kpi"><strong>5 Venues</strong><span>16,400+ combined verified reviews</span></div>
+        <div class="kpi"><strong>5 Identities</strong><span>Zero shared templates or hotlinks</span></div>
+        <div class="kpi"><strong>PL / EN / DE</strong><span>Tailored to GDN flight &amp; road traffic</span></div>
+        <div class="kpi"><strong>100% Honest</strong><span>Verified public facts + clear placeholders</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2 class="sec-title">Gdańsk Inbound Visitor Corridors</h2>
+      <p class="sec-sub">Every demo is engineered for the real international and domestic demand feeding Gdańsk Old Town.</p>
+      <div class="corridor-grid" id="corridors"></div>
+    </section>
+
+    <section style="padding-top: 12px;">
+      <h2 class="sec-title">Batch 2 Prospects &amp; Lane Competitor Playbooks</h2>
+      <p class="sec-sub">Open any live concept demo below to pitch directly on phone or desktop. Competitor notes stay here on the agency hub — never on client-facing demos.</p>
+      <div class="prospect-list" id="prospectList"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Agency Pitch Hub • Prepared Dec 2026 • Data sourced from verified <code>prospects.csv</code> audit &amp; live competitor study (<code>competitor-notes.json</code>).
+    </div>
+  </footer>
+
+  <script>
+    const PROSPECTS = [
+      {
+        rank: 6, slug: 'gdanski-bowke', name: 'Gdański Bowke',
+        address: 'ul. Długie Pobrzeże 11 (Motława Waterfront)',
+        rating: 'Google 4.5★ (5,527 reviews, Złota Firma)',
+        opp: 'Opportunity 8/10 • Perf 59 • LCP 19.4s',
+        issues: 'No mobile viewport tag; menu trapped inside a single JPG image; Lighthouse LCP 19.4s; barely any indexable homepage text.',
+        demoFeatures: 'Hanseatic maritime navy/gold identity, instant searchable HTML menu replacing the JPG, PL/EN/DE toggle, tap-to-call +48 53 380 11 11.'
+      },
+      {
+        rank: 7, slug: 'niesztuka-gdansk', name: 'nieSztuka Restaurant & Bar',
+        address: 'ul. Mariacka 2/3 (Klub Aktora)',
+        rating: 'Google 4.7★ (645) • Tripadvisor 4.7/5 (506) • trojmiasto.pl 5.9/6',
+        opp: 'Opportunity 8/10 • No Own Website',
+        issues: 'No owned website (niesztuka.pl is a domain-for-sale page); relies solely on OpenTable, Facebook, and Instagram.',
+        demoFeatures: 'Avant-garde Mariacka gallery & theatre-bar aesthetic, interactive Kitchen / Actor’s Bar board, direct OpenTable booking CTA, PL/EN toggle.'
+      },
+      {
+        rank: 8, slug: 'pan-papuga', name: 'Pan Papuga',
+        address: 'ul. Długa 81/83 (Złota Brama)',
+        rating: 'Google 4.7★ (3,379) • Tripadvisor 4.9/5 (#4 of 896)',
+        opp: 'Opportunity 8/10 • Perf 62 • Polish-Only Template',
+        issues: 'Only a Polish-only Menu.pl ordering template displaying an "Are you the owner of this brand?" banner; no tap-to-call.',
+        demoFeatures: 'Vibrant tropical-botanical palm & coral identity, filterable Pizza / Bistro / Cocktails showcase, clean Menu.pl order link, PL/EN toggle.'
+      },
+      {
+        rank: 9, slug: 'pierogarnia-stary-mlyn', name: 'Pierogarnia Stary Młyn',
+        address: 'ul. Świętego Ducha 64',
+        rating: 'Tripadvisor 4.7/5 (2,901 reviews)',
+        opp: 'Opportunity 7/10 • Perf 59 • Accessibility 69',
+        issues: 'Only a Polish-only Menu.pl ordering template (stary-mlyn-gdansk.menu.pl); no tap-to-call; Accessibility score 69.',
+        demoFeatures: 'Warm handcrafted mill-stone & wheat-gold aesthetic, interactive Baked / Boiled / Sweet pierogi tabs + Veggie/allergen filters, PL/EN/DE toggle, tap-to-call.'
+      },
+      {
+        rank: 10, slug: 'restauracja-dominikanska', name: 'Restauracja Dominikańska',
+        address: 'ul. Garbary 2/4',
+        rating: 'Google 4.6★ (3,989) • Tripadvisor 4.4/5 (545)',
+        opp: 'Opportunity 7/10 • Perf 67 • LCP 13.1s',
+        issues: 'No owned domain — listed on third-party restaurants-us.com directory page with 13.1s LCP and no prices.',
+        demoFeatures: 'Refined sandstone & burgundy Old Town townhouse identity, bilingual Polish tasting & Sunday family menu + group-table enquiry focus.'
+      }
+    ];
+
+    async function init() {
+      let notes = null;
+      try {
+        const res = await fetch('./competitor-notes.json');
+        if (res.ok) notes = await res.json();
+      } catch (e) {}
+
+      if (notes && notes.corridors) {
+        document.getElementById('corridors').innerHTML = `
+          <div class="corridor-card">
+            <h3>✈ Direct Flights into GDN (Lech Wałęsa Airport)</h3>
+            <ul>${notes.corridors.flightsGDN.map(x => '<li>' + x + '</li>').join('')}</ul>
+          </div>
+          <div class="corridor-card">
+            <h3>🚗 Road Corridors &amp; Baltic Ferries</h3>
+            <ul>${notes.corridors.roadsAndFerries.map(x => '<li>' + x + '</li>').join('')}</ul>
+          </div>
+        `;
+      }
+
+      document.getElementById('prospectList').innerHTML = PROSPECTS.map(p => {
+        const lane = notes ? notes.lanes.find(l => l.slug === p.slug) : null;
+        return `
+          <article class="p-card">
+            <div>
+              <div class="p-top">
+                <span class="rank-badge">RANK #${p.rank}</span>
+                <span class="score-badge">${p.opp}</span>
+              </div>
+              <h3>${p.name}</h3>
+              <div class="p-meta">${p.address} • ${p.rating}</div>
+              <div class="issue-box"><strong>Verified Audit Issue:</strong> ${p.issues}</div>
+              <p style="font-size:13.5px;color:#cbd5e1;margin:0 0 18px;"><strong>Demo Solution:</strong> ${p.demoFeatures}</p>
+              <a class="btn-demo" href="./${p.slug}/">Open Live Demo →</a>
+            </div>
+            <div class="comp-panel">
+              <h4>Lane Competitors Studied: ${lane ? lane.lane : ''}</h4>
+              <ul>
+                ${lane ? lane.competitors.map(c => '<li><strong>' + c.name + ':</strong> ' + c.strengths + '</li>').join('') : ''}
+              </ul>
+              <h4>Key Takeaways Applied</h4>
+              <ul>
+                ${lane ? lane.takeaways.map(t => '<li>' + t + '</li>').join('') : ''}
+              </ul>
+              <div class="aud-fit"><strong>Flight &amp; Road Audience Fit:</strong> ${lane ? lane.audienceFit : ''}</div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+    init();
+  </script>
+</body>
+</html>

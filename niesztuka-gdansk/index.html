@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27><rect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230c0f14%27/><text x=%2716%27 y=%2722%27 text-anchor=%27middle%27 font-size=%2718%27 fill=%27%23eab308%27>G</text></svg>" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>nieSztuka Restaurant &amp; Bar — Neo-Bistro on ul. Mariacka 2/3, Gdańsk</title>
+  <meta name="description" content="nieSztuka Restaurant & Bar (Klub Aktora) on ul. Mariacka 2/3, Gdańsk. Glocal neo-bistro with a daily-changing seasonal menu, craft cocktails, and direct OpenTable booking." />
+  <meta property="og:title" content="nieSztuka Restaurant & Bar — Mariacka Neo-Bistro & Actor's Bar" />
+  <meta property="og:description" content="Local Pomeranian produce meets global flavours on Gdańsk's iconic ul. Mariacka. Rated 4.7★ on Google & Tripadvisor." />
+  <meta property="og:type" content="restaurant" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarOrPub",
+    "name": "nieSztuka Restaurant & Bar",
+    "servesCuisine": ["Neo-Bistro", "Modern Polish", "Glocal"],
+    "telephone": "+48 575 739 012",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Mariacka 2/3",
+      "addressLocality": "Gdańsk",
+      "postalCode": "80-833",
+      "addressCountry": "PL"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.7",
+      "reviewCount": "645",
+      "bestRating": "5"
+    },
+    "sameAs": [
+      "https://www.opentable.com/restaurant/profile/394620",
+      "https://www.instagram.com/niesztuka_restaurant/"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --ink: #111113;
+      --charcoal: #19191d;
+      --alabaster: #f4f1ec;
+      --stone: #e6e0d6;
+      --copper: #c65d3b;
+      --copper-bright: #df7451;
+      --muted: #6f6c67;
+      --hairline: rgba(17, 17, 19, 0.14);
+      --hairline-dark: rgba(244, 241, 236, 0.16);
+      --serif: 'Instrument Serif', Georgia, serif;
+      --sans: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--alabaster);
+      color: var(--ink);
+      line-height: 1.55;
+      overflow-x: hidden;
+      padding-bottom: 72px;
+    }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+
+    .demo-ribbon {
+      background: var(--ink);
+      color: #cfcac1;
+      font-size: 12px;
+      padding: 8px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid var(--hairline-dark);
+    }
+    .demo-ribbon button {
+      background: none;
+      border: 1px solid rgba(255,255,255,0.28);
+      color: #fff;
+      border-radius: 3px;
+      padding: 2px 8px;
+      cursor: pointer;
+    }
+    .demo-ribbon.hidden { display: none; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(244, 241, 236, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--hairline);
+    }
+    .nav-wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 28px;
+      letter-spacing: -0.01em;
+      line-height: 1;
+    }
+    .brand-tag {
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      display: block;
+    }
+    .nav-links { display: none; gap: 26px; }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+    }
+    .nav-links a:hover { color: var(--copper); }
+    @media (min-width: 820px) { .nav-links { display: flex; } }
+
+    .nav-right { display: flex; align-items: center; gap: 10px; }
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--hairline);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .lang-toggle button {
+      border: 0;
+      background: transparent;
+      padding: 5px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--muted);
+    }
+    .lang-toggle button.active { background: var(--ink); color: var(--alabaster); }
+
+    /* Hero: Gallery Editorial Split */
+    .hero {
+      background: var(--ink);
+      color: var(--alabaster);
+      padding: 56px 18px 68px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 85% 18%, rgba(198, 93, 59, 0.26), transparent 45%),
+        linear-gradient(90deg, rgba(244,241,236,0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 72px 72px;
+      pointer-events: none;
+    }
+    .container { max-width: 1180px; margin: 0 auto; position: relative; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: end;
+    }
+    @media (min-width: 880px) {
+      .hero { padding: 88px 24px 96px; }
+      .hero-grid { grid-template-columns: 1.35fr 0.65fr; gap: 48px; }
+    }
+    .kicker {
+      font-size: 11px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--copper-bright);
+      margin-bottom: 16px;
+      font-weight: 600;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(44px, 7.5vw, 82px);
+      font-weight: 400;
+      line-height: 0.98;
+      margin: 0 0 22px;
+      letter-spacing: -0.02em;
+    }
+    h1 em { color: var(--copper-bright); font-style: italic; }
+    .hero-copy {
+      max-width: 560px;
+      color: #c8c3ba;
+      font-size: 16px;
+      margin: 0 0 30px;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 22px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 3px;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .btn-copper { background: var(--copper); color: #fff; }
+    .btn-copper:hover { background: var(--copper-bright); }
+    .btn-ghost { border-color: rgba(244,241,236,0.35); color: var(--alabaster); }
+    .btn-ghost:hover { border-color: var(--copper-bright); color: var(--copper-bright); }
+
+    .score-plaque {
+      border: 1px solid var(--hairline-dark);
+      background: rgba(255,255,255,0.03);
+      padding: 24px;
+    }
+    .score-plaque .big {
+      font-family: var(--serif);
+      font-size: 52px;
+      line-height: 1;
+      color: var(--alabaster);
+    }
+    .score-plaque .sub { font-size: 12px; color: #b6b0a6; margin-top: 6px; }
+    .score-meta {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--hairline-dark);
+      display: grid;
+      gap: 8px;
+      font-size: 13px;
+      color: #dad4ca;
+    }
+
+    /* Editorial Sections */
+    section { padding: 68px 18px; }
+    @media (min-width: 880px) { section { padding: 92px 24px; } }
+    .sec-header {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--hairline);
+      margin-bottom: 32px;
+    }
+    @media (min-width: 820px) {
+      .sec-header { flex-direction: row; justify-content: space-between; align-items: flex-end; }
+    }
+    .sec-header h2 {
+      font-family: var(--serif);
+      font-size: clamp(34px, 5vw, 52px);
+      font-weight: 400;
+      margin: 0;
+      line-height: 1.05;
+    }
+    .sec-header p { max-width: 440px; margin: 0; color: var(--muted); font-size: 14px; }
+
+    /* Philosophy triptych */
+    .triptych {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--hairline);
+    }
+    @media (min-width: 780px) { .triptych { grid-template-columns: repeat(3, 1fr); } }
+    .cell {
+      padding: 26px 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+    @media (min-width: 780px) {
+      .cell { padding: 28px 26px; border-right: 1px solid var(--hairline); }
+      .cell:first-child { padding-left: 0; }
+      .cell:last-child { border-right: 0; padding-right: 0; }
+    }
+    .cell-num { font-size: 11px; letter-spacing: 0.18em; color: var(--copper); font-weight: 700; }
+    .cell h3 { font-family: var(--serif); font-size: 28px; font-weight: 400; margin: 8px 0; }
+    .cell p { margin: 0; font-size: 14px; color: var(--muted); }
+
+    /* Interactive Board: Kitchen vs Actor's Bar */
+    .board-sec { background: var(--stone); border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
+    .board-switch {
+      display: inline-flex;
+      border: 1px solid var(--ink);
+      margin-bottom: 24px;
+    }
+    .board-switch button {
+      border: 0;
+      background: transparent;
+      padding: 11px 20px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      color: var(--ink);
+    }
+    .board-switch button.active { background: var(--ink); color: var(--alabaster); }
+    .notice-bar {
+      font-size: 13px;
+      padding: 12px 16px;
+      background: var(--alabaster);
+      border-left: 3px solid var(--copper);
+      color: #49453f;
+      margin-bottom: 24px;
+    }
+    .board-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 780px) { .board-list { grid-template-columns: 1fr 1fr; } }
+    .plate {
+      background: var(--alabaster);
+      border: 1px solid var(--hairline);
+      padding: 20px 22px;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .plate h4 { font-family: var(--serif); font-size: 24px; font-weight: 400; margin: 0 0 6px; }
+    .plate p { margin: 0; font-size: 13px; color: var(--muted); }
+    .plate-tag { font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--copper); font-weight: 600; white-space: nowrap; }
+
+    /* Hours & Booking */
+    .visit-grid { display: grid; grid-template-columns: 1fr; gap: 28px; }
+    @media (min-width: 820px) { .visit-grid { grid-template-columns: 1fr 1fr; } }
+    .box { border: 1px solid var(--hairline); padding: 28px; background: #faf8f4; }
+    .box h3 { font-family: var(--serif); font-size: 32px; font-weight: 400; margin: 0 0 14px; }
+    .hours-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-bottom: 14px; }
+    .hours-table td { padding: 8px 0; border-bottom: 1px solid var(--hairline); }
+    .hours-table td:last-child { text-align: right; font-weight: 500; }
+
+    footer {
+      background: var(--ink);
+      color: #aba59c;
+      padding: 36px 18px;
+      font-size: 13px;
+    }
+    footer .foot { max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; }
+    footer a { color: var(--copper-bright); text-decoration: none; }
+
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--ink); border-top: 1px solid var(--copper);
+      display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; padding: 10px 10px;
+    }
+    .mobile-bar a {
+      text-align: center; padding: 10px 6px; font-size: 12px; font-weight: 600;
+      text-decoration: none; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.04em;
+    }
+    .mobile-bar a.book { background: var(--copper); color: #fff; }
+    .mobile-bar a.sec { background: rgba(255,255,255,0.08); color: var(--alabaster); }
+    @media (min-width: 768px) { .mobile-bar { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="demo-ribbon" id="demoRibbon">
+    <span>Concept Demo prepared for <strong>nieSztuka Restaurant &amp; Bar</strong> — built with verified public info &amp; sample placeholders.</span>
+    <button type="button" onclick="document.getElementById('demoRibbon').classList.add('hidden')" aria-label="Dismiss">✕</button>
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="3" y="3" width="30" height="30" stroke="#111113" stroke-width="1.5"/>
+          <path d="M9 27L27 9" stroke="#c65d3b" stroke-width="1.6"/>
+          <circle cx="13" cy="13" r="3" stroke="#111113" stroke-width="1.4"/>
+          <circle cx="23" cy="23" r="3" fill="#c65d3b"/>
+        </svg>
+        <div>
+          <span class="brand-name">nieSztuka</span>
+          <span class="brand-tag">Mariacka 2/3 • Neo-Bistro &amp; Bar</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#philosophy" data-i18n="navPhil">Philosophy</a>
+        <a href="#board" data-i18n="navBoard">Kitchen &amp; Bar</a>
+        <a href="#visit" data-i18n="navVisit">Book &amp; Visit</a>
+      </nav>
+      <div class="nav-right">
+        <div class="lang-toggle">
+          <button type="button" data-lang="pl">PL</button>
+          <button type="button" data-lang="en" class="active">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="kicker" data-i18n="kicker">ul. Mariacka 2/3 • Gdańsk • Klub Aktora</div>
+          <h1 data-i18n="heroTitle">Glocal Neo-Bistro &amp; <em>Actor’s Bar</em></h1>
+          <p class="hero-copy" data-i18n="heroCopy">Tucked onto Gdańsk’s most atmospheric cobblestone street. Local Pomeranian ingredients meet global technique on a short, ever-evolving seasonal board — paired with signature cocktails and natural wines.</p>
+          <div class="actions">
+            <a class="btn btn-copper" target="_blank" rel="noopener" href="https://www.opentable.com/restaurant/profile/394620" data-i18n="ctaBook">Book via OpenTable</a>
+            <a class="btn btn-ghost" href="#board" data-i18n="ctaBoard">Explore Kitchen &amp; Bar</a>
+          </div>
+        </div>
+        <aside class="score-plaque">
+          <div class="big">4.7 ★</div>
+          <div class="sub">Google (645 reviews) • Tripadvisor 4.7/5 (506) • trojmiasto.pl 5.9/6</div>
+          <div class="score-meta">
+            <div><strong data-i18n="plaqueAddr">Address:</strong> ul. Mariacka 2/3, 80-833 Gdańsk</div>
+            <div><strong data-i18n="plaqueTel">Phone:</strong> <a href="tel:+48575739012" style="color:var(--copper-bright);text-decoration:none;">+48 575 739 012</a></div>
+            <div><strong>Instagram:</strong> <a target="_blank" rel="noopener" href="https://www.instagram.com/niesztuka_restaurant/" style="color:#f4f1ec;">@niesztuka_restaurant</a></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="philosophy">
+      <div class="container">
+        <div class="sec-header">
+          <h2 data-i18n="philTitle">A Living Stage for Food &amp; Cocktails</h2>
+          <p data-i18n="philSub">Replacing third-party directory guesswork with an owned editorial home worthy of Mariacka’s creative pulse.</p>
+        </div>
+        <div class="triptych">
+          <div class="cell">
+            <div class="cell-num">01 / GLOCAL KITCHEN</div>
+            <h3 data-i18n="c1Title">Short, Daily-Shifting Menu</h3>
+            <p data-i18n="c1Body">Rooted in local farms and Baltic fisheries, shaped by international flavours. Every visit brings fresh seasonal plates rather than a static 60-item binder.</p>
+          </div>
+          <div class="cell">
+            <div class="cell-num">02 / KLUB AKTORA</div>
+            <h3 data-i18n="c2Title">Late-Evening Cocktail Culture</h3>
+            <p data-i18n="c2Body">An intimate theatre-bar atmosphere where house infusions, low-intervention wines, and conversation stretch effortlessly past dinner.</p>
+          </div>
+          <div class="cell">
+            <div class="cell-num">03 / MARIACKA ADDRESS</div>
+            <h3 data-i18n="c3Title">From Amber Terraces to Table</h3>
+            <p data-i18n="c3Body">Steps from St. Mary’s Basilica — welcoming Gdańsk regulars, Warsaw weekenders, and European city-breakers alike.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="board" class="board-sec">
+      <div class="container">
+        <div class="sec-header">
+          <h2 data-i18n="boardTitle">Seasonal Board &amp; Bar Programme</h2>
+          <p data-i18n="boardSub">Switch between tonight’s sample kitchen plates and Actor’s Bar pours.</p>
+        </div>
+        <div class="board-switch" role="tablist">
+          <button type="button" class="active" data-tab="kitchen" data-i18n="tabKitchen">Kitchen Plates</button>
+          <button type="button" data-tab="bar" data-i18n="tabBar">Actor’s Bar</button>
+        </div>
+        <div class="notice-bar" data-i18n="sampleNote">
+          <strong>Sample Seasonal Board:</strong> Because nieSztuka changes its menu frequently, items below are concept placeholders. Owner to confirm current dishes, cocktails, and prices.
+        </div>
+        <div class="board-list" id="boardList"></div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container visit-grid">
+        <div class="box">
+          <h3 data-i18n="hoursTitle">Hours &amp; Location</h3>
+          <table class="hours-table">
+            <tr><td data-i18n="h1">Mon – Thu</td><td>14:00 – 22:00</td></tr>
+            <tr><td data-i18n="h2">Friday</td><td>14:00 – 23:00</td></tr>
+            <tr><td data-i18n="h3">Saturday</td><td>13:00 – 23:00</td></tr>
+            <tr><td data-i18n="h4">Sunday</td><td>13:00 – 22:00</td></tr>
+          </table>
+          <p style="font-size:12px;color:var(--muted);margin:0 0 18px;" data-i18n="hoursNote">Hours referenced from trojmiasto.pl public listing — owner to confirm current seasonal hours.</p>
+          <a class="btn btn-copper" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=nieSztuka+Mariacka+2%2F3+Gda%C5%84sk" data-i18n="mapsBtn">Directions on Google Maps</a>
+        </div>
+        <div class="box">
+          <h3 data-i18n="bookTitle">Reserve Your Table</h3>
+          <p style="font-size:14px;color:var(--muted);margin-top:0;" data-i18n="bookCopy">Because our dining room on ul. Mariacka is intimate, evening reservations are warmly recommended. Book directly online via OpenTable or call the bar.</p>
+          <div class="actions" style="margin-top:20px;">
+            <a class="btn btn-copper" target="_blank" rel="noopener" href="https://www.opentable.com/restaurant/profile/394620" data-i18n="ctaBook">Book via OpenTable</a>
+            <a class="btn" style="border-color:var(--ink);color:var(--ink);" href="tel:+48575739012">+48 575 739 012</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div><strong>nieSztuka Restaurant &amp; Bar</strong> • ul. Mariacka 2/3, 80-833 Gdańsk • <a href="tel:+48575739012">+48 575 739 012</a></div>
+      <div>Verified public ratings: Google 4.7★ (645) • Tripadvisor 4.7/5 (506) • Concept Demo</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="book" target="_blank" rel="noopener" href="https://www.opentable.com/restaurant/profile/394620" data-i18n="mobBook">OpenTable</a>
+    <a class="sec" href="tel:+48575739012" data-i18n="mobCall">Call</a>
+    <a class="sec" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=nieSztuka+Mariacka+2%2F3+Gda%C5%84sk" data-i18n="mobMap">Map</a>
+  </div>
+
+  <script>
+    const BOARD = {
+      kitchen: [
+        { tag: 'Small Plate', pl: 'Tatar wołowy z palonym masłem i piklami', en: 'Hand-Cut Beef Tartare, Brown Butter & Pickles', desc: { pl: 'Przykładowa pozycja sezonowa (cena do potwierdzenia).', en: 'Sample seasonal small plate (owner to confirm price).' } },
+        { tag: 'Baltic', pl: 'Pstrąg pomorski z puree z selera i koperkiem', en: 'Pomeranian Trout, Celeriac Purée & Herb Oil', desc: { pl: 'Lokalna ryba w nowoczesnym wydaniu (przykładowa pozycja).', en: 'Local catch in a glocal neo-bistro style (sample placeholder).' } },
+        { tag: 'Vegetarian', pl: 'Pieczony kalafior z kremem miso i orzechami', en: 'Charred Cauliflower, Miso Cream & Toasted Hazelnuts', desc: { pl: 'Sezonowe warzywa z akcentem umami (przykładowa pozycja).', en: 'Seasonal produce with umami glaze (sample placeholder).' } },
+        { tag: 'Sweet', pl: 'Sernik baskijski z owocami sezonowymi', en: 'Burnt Basque Cheesecake & Seasonal Compote', desc: { pl: 'Codzienna propozycja deserowa (przykładowa pozycja).', en: 'Daily dessert feature (sample placeholder).' } }
+      ],
+      bar: [
+        { tag: 'Signature', pl: 'Mariacka Negroni na wiśniówce', en: 'Mariacka Cherry-Infused Negroni', desc: { pl: 'Autorski koktajl Klubu Aktora (przykładowa pozycja).', en: 'House Actor’s Bar twist (sample placeholder).' } },
+        { tag: 'Botanical', pl: 'Bursztynowy Sour z rokitnikiem', en: 'Baltic Sea-Buckthorn & Gin Sour', desc: { pl: 'Świeży, cytrusowo-ziołowy profil (przykładowa pozycja).', en: 'Crisp coastal botanical sour (sample placeholder).' } },
+        { tag: 'Natural Wine', pl: 'Karta win naturalnych i niskointerwencyjnych', en: 'Curated Natural & Low-Intervention Wines', desc: { pl: 'Na kieliszki i butelki — aktualna selekcja w lokalu.', en: 'By the glass & bottle — current pours confirmed at the bar.' } },
+        { tag: 'Zero-Proof', pl: 'Rzemieślnicze koktajle 0% i fermenty', en: 'House Botanical 0% Cocktails & Ferments', desc: { pl: 'Bezalkoholowe kompozycje sezonowe (przykładowa pozycja).', en: 'Seasonal zero-proof pairings (sample placeholder).' } }
+      ]
+    };
+
+    const I18N = {
+      en: {
+        navPhil: 'Philosophy', navBoard: 'Kitchen & Bar', navVisit: 'Book & Visit',
+        kicker: 'ul. Mariacka 2/3 • Gdańsk • Klub Aktora',
+        heroTitle: 'Glocal Neo-Bistro & Actor’s Bar',
+        heroCopy: 'Tucked onto Gdańsk’s most atmospheric cobblestone street. Local Pomeranian ingredients meet global technique on a short, ever-evolving seasonal board — paired with signature cocktails and natural wines.',
+        ctaBook: 'Book via OpenTable', ctaBoard: 'Explore Kitchen & Bar',
+        plaqueAddr: 'Address:', plaqueTel: 'Phone:',
+        philTitle: 'A Living Stage for Food & Cocktails', philSub: 'Replacing third-party directory guesswork with an owned editorial home worthy of Mariacka’s creative pulse.',
+        c1Title: 'Short, Daily-Shifting Menu', c1Body: 'Rooted in local farms and Baltic fisheries, shaped by international flavours. Every visit brings fresh seasonal plates rather than a static 60-item binder.',
+        c2Title: 'Late-Evening Cocktail Culture', c2Body: 'An intimate theatre-bar atmosphere where house infusions, low-intervention wines, and conversation stretch effortlessly past dinner.',
+        c3Title: 'From Amber Terraces to Table', c3Body: 'Steps from St. Mary’s Basilica — welcoming Gdańsk regulars, Warsaw weekenders, and European city-breakers alike.',
+        boardTitle: 'Seasonal Board & Bar Programme', boardSub: 'Switch between tonight’s sample kitchen plates and Actor’s Bar pours.',
+        tabKitchen: 'Kitchen Plates', tabBar: 'Actor’s Bar',
+        sampleNote: 'Sample Seasonal Board: Because nieSztuka changes its menu frequently, items below are concept placeholders. Owner to confirm current dishes, cocktails, and prices.',
+        hoursTitle: 'Hours & Location', h1: 'Mon – Thu', h2: 'Friday', h3: 'Saturday', h4: 'Sunday',
+        hoursNote: 'Hours referenced from trojmiasto.pl public listing — owner to confirm current seasonal hours.',
+        mapsBtn: 'Directions on Google Maps', bookTitle: 'Reserve Your Table',
+        bookCopy: 'Because our dining room on ul. Mariacka is intimate, evening reservations are warmly recommended. Book directly online via OpenTable or call the bar.',
+        mobBook: 'OpenTable', mobCall: 'Call', mobMap: 'Map'
+      },
+      pl: {
+        navPhil: 'Filozofia', navBoard: 'Kuchnia i Bar', navVisit: 'Rezerwacje',
+        kicker: 'ul. Mariacka 2/3 • Gdańsk • Klub Aktora',
+        heroTitle: 'Glocal Neo-Bistro i Klub Aktora',
+        heroCopy: 'Przy najbardziej klimatycznej uliczce Gdańska. Lokalne produkty łączymy z wpływami z całego świata w krótkiej, codziennie zmieniającej się karcie — w towarzystwie autorskich koktajli i win.',
+        ctaBook: 'Rezerwuj przez OpenTable', ctaBoard: 'Zobacz kuchnię i bar',
+        plaqueAddr: 'Adres:', plaqueTel: 'Telefon:',
+        philTitle: 'Żywa scena smaku i koktajli', philSub: 'Własna strona internetowa godna charakteru Mariackiej — zamiast przypadkowych katalogów i strony domeny na sprzedaż.',
+        c1Title: 'Krótkie, sezonowe menu', c1Body: 'Lokalni dostawcy, bałtyckie ryby i światowe inspiracje. Karta żyje razem z porą roku i zmienia się niemal codziennie.',
+        c2Title: 'Wieczorna kultura baru', c2Body: 'Kameralny klimat Klubu Aktora, autorskie koktajle, wina naturalne i spotkania przeciągające się do późnego wieczora.',
+        c3Title: 'W sercu ulicy Mariackiej', c3Body: 'Kilka kroków od Bazyliki Mariackiej — dla stałych bywalców z Trójmiasta, gości z Warszawy i podróżników z całej Europy.',
+        boardTitle: 'Karta sezonowa i bar', boardSub: 'Przełącz pomiędzy przykładowymi talerzykami kuchni a kartą Klubu Aktora.',
+        tabKitchen: 'Kuchnia', tabBar: 'Klub Aktora / Bar',
+        sampleNote: 'Przykładowa karta: menu nieSztuki zmienia się niemal codziennie, więc poniższe pozycje są poglądowe. Właściciel potwierdzi aktualną kartę i ceny.',
+        hoursTitle: 'Godziny i lokalizacja', h1: 'Pon – Czw', h2: 'Piątek', h3: 'Sobota', h4: 'Niedziela',
+        hoursNote: 'Godziny na podstawie publicznego wpisu trojmiasto.pl — do potwierdzenia przez właściciela.',
+        mapsBtn: 'Wyznacz trasę w Google Maps', bookTitle: 'Zarezerwuj stolik',
+        bookCopy: 'Ze względu na kameralny charakter sali przy ul. Mariackiej polecamy wcześniejszą rezerwację przez OpenTable lub telefonicznie.',
+        mobBook: 'Rezerwuj', mobCall: 'Zadzwoń', mobMap: 'Mapa'
+      }
+    };
+
+    let lang = 'en', tab = 'kitchen';
+    function renderBoard() {
+      document.getElementById('boardList').innerHTML = BOARD[tab].map(item => `
+        <article class="plate">
+          <div>
+            <h4>${item[lang]}</h4>
+            <p>${item.desc[lang]}</p>
+          </div>
+          <span class="plate-tag">${item.tag}</span>
+        </article>
+      `).join('');
+    }
+    function applyLang(l) {
+      lang = l;
+      document.documentElement.lang = l;
+      document.querySelectorAll('.lang-toggle button').forEach(b => b.classList.toggle('active', b.dataset.lang === l));
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.dataset.i18n;
+        if (I18N[l][k]) el.textContent = I18N[l][k];
+      });
+      renderBoard();
+    }
+    document.querySelectorAll('.lang-toggle button').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
+    document.querySelectorAll('.board-switch button').forEach(b => b.addEventListener('click', () => {
+      tab = b.dataset.tab;
+      document.querySelectorAll('.board-switch button').forEach(x => x.classList.toggle('active', x === b));
+      renderBoard();
+    }));
+    applyLang('en');
+  </script>
+</body>
+</html>

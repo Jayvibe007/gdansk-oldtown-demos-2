@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27><rect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230c0f14%27/><text x=%2716%27 y=%2722%27 text-anchor=%27middle%27 font-size=%2718%27 fill=%27%23eab308%27>G</text></svg>" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restauracja Dominikańska — Modern-Classic Polish Dining | ul. Garbary 2/4, Gdańsk</title>
+  <meta name="description" content="Restauracja Dominikańska on ul. Garbary 2/4, Gdańsk Old Town. Rated 4.6★ across 3,989 Google reviews. Authentic Polish cuisine, seasonal tasting plates & family/group table bookings." />
+  <meta property="og:title" content="Restauracja Dominikańska — Polish Old Town Townhouse Dining, Gdańsk" />
+  <meta property="og:description" content="3,989 Google reviews (4.6★) & 545 Tripadvisor reviews. Traditional Polish hospitality on ul. Garbary 2/4." />
+  <meta property="og:type" content="restaurant" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Restauracja Dominikańska",
+    "servesCuisine": ["Polish", "Traditional Polish", "Central European"],
+    "telephone": "+48 663 334 300",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Garbary 2/4",
+      "addressLocality": "Gdańsk",
+      "postalCode": "80-827",
+      "addressCountry": "PL"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "3989",
+      "bestRating": "5"
+    },
+    "openingHours": "Owner to confirm current hours"
+  }
+  </script>
+  <style>
+    :root {
+      --sand: #f5efe6;
+      --sand-deep: #e9dfd0;
+      --burgundy: #6b1d2f;
+      --burgundy-dark: #4c1220;
+      --sage: #4f6354;
+      --espresso: #1e1918;
+      --muted: #615854;
+      --border: #d9cdbc;
+      --serif: 'Libre Baskerville', Georgia, serif;
+      --sans: 'Outfit', system-ui, -apple-system, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      margin: 0; font-family: var(--sans); background: var(--sand); color: var(--espresso);
+      line-height: 1.6; overflow-x: hidden; padding-bottom: 72px;
+    }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+
+    .demo-ribbon {
+      background: var(--espresso); color: #ddd3c6; font-size: 12px;
+      padding: 8px 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    .demo-ribbon button {
+      background: transparent; border: 1px solid rgba(255,255,255,0.3); color: #fff;
+      border-radius: 4px; padding: 2px 8px; cursor: pointer;
+    }
+    .demo-ribbon.hidden { display: none; }
+
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(245, 239, 230, 0.96); backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      max-width: 1120px; margin: 0 auto; padding: 14px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--espresso); }
+    .brand-title { font-family: var(--serif); font-size: 19px; font-weight: 700; line-height: 1.1; }
+    .brand-sub { display: block; font-size: 11px; color: var(--burgundy); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+    .nav-links { display: none; gap: 24px; }
+    .nav-links a { text-decoration: none; color: var(--espresso); font-size: 14px; font-weight: 500; }
+    .nav-links a:hover { color: var(--burgundy); }
+    @media (min-width: 820px) { .nav-links { display: flex; } }
+
+    .lang-btn-group { display: inline-flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+    .lang-btn-group button {
+      border: 0; background: #fff; color: var(--espresso); padding: 6px 11px;
+      font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+    .lang-btn-group button.active { background: var(--burgundy); color: #fff; }
+
+    /* Hero */
+    .hero {
+      padding: 64px 18px 72px;
+      background:
+        radial-gradient(circle at 90% 10%, rgba(107, 29, 47, 0.09), transparent 45%),
+        radial-gradient(circle at 10% 90%, rgba(79, 99, 84, 0.12), transparent 45%),
+        var(--sand);
+      border-bottom: 1px solid var(--border);
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: center; }
+    @media (min-width: 860px) {
+      .hero { padding: 86px 24px 92px; }
+      .hero-grid { grid-template-columns: 1.2fr 0.8fr; gap: 48px; }
+    }
+    .kicker {
+      color: var(--sage); font-size: 12px; font-weight: 700;
+      letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 14px;
+    }
+    h1 {
+      font-family: var(--serif); font-size: clamp(32px, 5.2vw, 54px);
+      line-height: 1.15; margin: 0 0 18px; color: var(--espresso);
+    }
+    .hero p.lead { font-size: 16px; color: var(--muted); max-width: 560px; margin: 0 0 28px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 13px 22px; border-radius: 6px; font-size: 14px; font-weight: 600;
+      text-decoration: none; border: 1.5px solid transparent; cursor: pointer;
+    }
+    .btn-burgundy { background: var(--burgundy); color: #fff; }
+    .btn-burgundy:hover { background: var(--burgundy-dark); }
+    .btn-outline { border-color: var(--espresso); color: var(--espresso); background: transparent; }
+
+    .townhouse-card {
+      background: var(--burgundy); color: #faf4ec; border-radius: 12px; padding: 28px;
+      box-shadow: 0 20px 44px rgba(30, 25, 24, 0.16);
+    }
+    .townhouse-card h2 { font-family: var(--serif); font-size: 22px; margin: 0 0 14px; color: #fff; }
+    .rating-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 18px; }
+    .r-box { background: rgba(255,255,255,0.1); border-radius: 8px; padding: 12px; }
+    .r-box strong { display: block; font-size: 22px; line-height: 1.1; }
+    .r-box span { font-size: 11px; color: #ebd9dc; }
+    .meta-lines { font-size: 13px; display: grid; gap: 8px; color: #f4e8ea; }
+
+    section { padding: 64px 18px; }
+    @media (min-width: 860px) { section { padding: 84px 24px; } }
+    .sec-head { max-width: 660px; margin-bottom: 28px; }
+    .sec-head .sub { color: var(--burgundy); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; }
+    .sec-head h2 { font-family: var(--serif); font-size: clamp(28px, 4.5vw, 40px); margin: 8px 0 10px; line-height: 1.2; }
+    .sec-head p { margin: 0; color: var(--muted); }
+
+    /* Menu */
+    .menu-sec { background: #fffcf7; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sample-banner {
+      background: var(--sand); border-left: 3px solid var(--burgundy);
+      padding: 12px 16px; font-size: 13px; color: var(--espresso); margin-bottom: 24px;
+    }
+    .course-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+    .c-tab {
+      padding: 9px 16px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--sand); color: var(--espresso); font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .c-tab.active { background: var(--burgundy); color: #fff; border-color: var(--burgundy); }
+    .dish-list { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 760px) { .dish-list { grid-template-columns: 1fr 1fr; } }
+    .dish-row {
+      background: var(--sand); border: 1px solid var(--border); border-radius: 8px;
+      padding: 18px 20px; display: flex; justify-content: space-between; gap: 12px;
+    }
+    .dish-row h3 { font-family: var(--serif); font-size: 17px; margin: 0 0 6px; }
+    .dish-row p { margin: 0; font-size: 13px; color: var(--muted); }
+    .dish-row .price { font-size: 12px; font-weight: 700; color: var(--burgundy); white-space: nowrap; }
+
+    /* Group & Family Table Enquiry */
+    .group-grid { display: grid; grid-template-columns: 1fr; gap: 28px; }
+    @media (min-width: 820px) { .group-grid { grid-template-columns: 1fr 1fr; } }
+    .panel { background: #fffcf7; border: 1px solid var(--border); border-radius: 12px; padding: 26px; }
+    .panel h3 { font-family: var(--serif); font-size: 23px; margin: 0 0 10px; }
+    .f-grid { display: grid; gap: 12px; margin-top: 14px; }
+    .f-two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 4px; color: var(--espresso); }
+    input, select, textarea {
+      width: 100%; padding: 10px 12px; border: 1px solid var(--border); border-radius: 6px;
+      font-family: var(--sans); font-size: 14px; background: #fff;
+    }
+
+    footer { background: var(--espresso); color: #c7bdb4; padding: 34px 18px; font-size: 13px; }
+    footer .foot { max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; }
+    footer a { color: #f1c6cf; text-decoration: none; }
+
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--espresso); border-top: 2px solid var(--burgundy);
+      padding: 10px 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+    }
+    .mobile-bar a { text-align: center; padding: 11px 8px; border-radius: 6px; font-size: 13px; font-weight: 600; text-decoration: none; }
+    .mobile-bar a.call { background: var(--burgundy); color: #fff; }
+    .mobile-bar a.maps { background: rgba(255,255,255,0.12); color: #fff; }
+    @media (min-width: 768px) { .mobile-bar { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="demo-ribbon" id="demoRibbon">
+    <span>Concept Demo prepared for <strong>Restauracja Dominikańska</strong> — built with verified public info &amp; sample placeholders.</span>
+    <button type="button" onclick="document.getElementById('demoRibbon').classList.add('hidden')" aria-label="Dismiss">✕</button>
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path d="M8 34V18L20 7l12 11v16H8z" stroke="#6b1d2f" stroke-width="2" fill="#f5efe6"/>
+          <path d="M15 34v-9a5 5 0 0110 0v9" stroke="#4f6354" stroke-width="2"/>
+          <circle cx="20" cy="14" r="2" fill="#6b1d2f"/>
+        </svg>
+        <div>
+          <span class="brand-title">Restauracja Dominikańska</span>
+          <span class="brand-sub">ul. Garbary 2/4 • Gdańsk Old Town</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#menu" data-i18n="navMenu">Seasonal Menu</a>
+        <a href="#groups" data-i18n="navGroups">Family &amp; Groups</a>
+      </nav>
+      <div class="lang-btn-group">
+        <button type="button" data-lang="pl">PL</button>
+        <button type="button" data-lang="en" class="active">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="kicker" data-i18n="kicker">ul. Garbary 2/4 • Old Town Gdańsk</div>
+          <h1 data-i18n="heroTitle">Refined Polish Hospitality in the Heart of Old Gdańsk</h1>
+          <p class="lead" data-i18n="heroLead">Trusted by nearly 4,000 Google reviewers for generous traditional Polish cuisine, Sunday family lunches, and welcoming Old Town dining — now with an owned, fast-loading digital home.</p>
+          <div class="cta-row">
+            <a class="btn btn-burgundy" href="#groups" data-i18n="ctaBook">Reserve / Group Enquiry</a>
+            <a class="btn btn-outline" href="#menu" data-i18n="ctaMenu">View Sample Menu</a>
+          </div>
+        </div>
+        <aside class="townhouse-card">
+          <h2 data-i18n="cardHead">Verified Guest Trust</h2>
+          <div class="rating-row">
+            <div class="r-box"><strong>4.6 ★</strong><span>Google (3,989 reviews)</span></div>
+            <div class="r-box"><strong>4.4 / 5</strong><span>Tripadvisor (545 reviews)</span></div>
+          </div>
+          <div class="meta-lines">
+            <div><strong data-i18n="lblAddr">Address:</strong> ul. Garbary 2/4, 80-827 Gdańsk</div>
+            <div><strong data-i18n="lblTel">Phone:</strong> <a href="tel:+48663334300" style="color:#fff;font-weight:700;">+48 663 334 300</a></div>
+            <div><strong data-i18n="lblHours">Hours:</strong> <span data-i18n="valHours">Owner to confirm current hours</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="menu" class="menu-sec">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sub" data-i18n="menuSubTag">Traditional &amp; Seasonal Kitchen</div>
+          <h2 data-i18n="menuTitle">Polish Classics &amp; Tasting Highlights</h2>
+          <p data-i18n="menuLead">Replacing slow third-party directory pages with a clear, bilingual menu experience built for mobile guests.</p>
+        </div>
+        <div class="sample-banner" data-i18n="sampleNote">
+          <strong>Sample Menu Preview:</strong> Dishes below are concept placeholders with pricing to be confirmed by the owner. No unverified prices are displayed.
+        </div>
+        <div class="course-tabs" id="courseTabs">
+          <button class="c-tab active" data-course="soups" data-i18n="tSoups">Soups &amp; Starters</button>
+          <button class="c-tab" data-course="mains" data-i18n="tMains">Classic Polish Mains</button>
+          <button class="c-tab" data-course="tasting" data-i18n="tTasting">Sunday &amp; Group Platters</button>
+        </div>
+        <div class="dish-list" id="dishList"></div>
+      </div>
+    </section>
+
+    <section id="groups">
+      <div class="container group-grid">
+        <div class="panel">
+          <h3 data-i18n="grpTitle">Family Dinners &amp; Group Table Enquiries</h3>
+          <p style="font-size:14px;color:var(--muted);margin-top:0;" data-i18n="grpSub">Visiting Gdańsk for a weekend from Warsaw, Silesia, or abroad? Reserve a table for Sunday dinner, family celebrations, or organised Old Town groups.</p>
+          <form class="f-grid" onsubmit="event.preventDefault(); document.getElementById('grpMsg').textContent = 'Demo preview only — in production this sends directly to Restauracja Dominikańska.';">
+            <div class="f-two">
+              <div><label for="gName" data-i18n="fName">Your Name</label><input id="gName" type="text" placeholder="Marek Nowak" required /></div>
+              <div><label for="gSize" data-i18n="fSize">Party Size</label><select id="gSize"><option>2–4 guests</option><option>5–8 guests</option><option>9–16 guests (Group)</option><option>16+ guests</option></select></div>
+            </div>
+            <div class="f-two">
+              <div><label for="gDate" data-i18n="fDate">Date</label><input id="gDate" type="date" /></div>
+              <div><label for="gPhone" data-i18n="fPhone">Phone / Email</label><input id="gPhone" type="text" placeholder="+48 ..." required /></div>
+            </div>
+            <button class="btn btn-burgundy" type="submit" data-i18n="fSubmit">Send Enquiry (Demo Preview)</button>
+            <div id="grpMsg" style="font-size:12px;color:var(--sage);font-weight:600;"></div>
+          </form>
+        </div>
+        <div class="panel">
+          <h3 data-i18n="locTitle">Direct Contact &amp; Directions</h3>
+          <p style="font-size:14px;color:var(--muted);margin-top:0;" data-i18n="locCopy">Situated on ul. Garbary 2/4 — a quiet, central Old Town lane just steps from ul. Długa and the Great Armoury.</p>
+          <div style="display:grid;gap:10px;margin:18px 0;font-size:14px;">
+            <div><strong>Address:</strong> ul. Garbary 2/4, 80-827 Gdańsk</div>
+            <div><strong>Telephone:</strong> <a href="tel:+48663334300" style="color:var(--burgundy);font-weight:700;">+48 663 334 300</a></div>
+            <div><strong>Hours:</strong> <span data-i18n="valHours">Owner to confirm current hours</span></div>
+          </div>
+          <a class="btn btn-outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Restauracja+Dominika%C5%84ska+Garbary+2%2F4+Gda%C5%84sk" data-i18n="mapsBtn">Open in Google Maps →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div><strong>Restauracja Dominikańska</strong> • ul. Garbary 2/4, 80-827 Gdańsk • <a href="tel:+48663334300">+48 663 334 300</a></div>
+      <div>Verified public ratings: Google 4.6★ (3,989) • Tripadvisor 4.4/5 (545) • Concept Demo</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="call" href="tel:+48663334300" data-i18n="mobCall">Call +48 663 334 300</a>
+    <a class="maps" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Restauracja+Dominika%C5%84ska+Garbary+2%2F4+Gda%C5%84sk" data-i18n="mobMap">Directions</a>
+  </div>
+
+  <script>
+    const COURSES = {
+      soups: [
+        { pl: 'Domowy żurek na zakwasie z białą kiełbasą', en: 'Traditional Polish Sour Rye Soup (Żurek)', desc: { pl: 'Podawany z jajkiem i świeżym pieczywem (przykładowa pozycja).', en: 'Served with white sausage, egg & country bread (sample placeholder).' } },
+        { pl: 'Rosół staropolski z domowym makaronem', en: 'Slow-Simmered Polish Broth with Homemade Noodles', desc: { pl: 'Klasyczny początek niedzielnego obiadu (przykładowa pozycja).', en: 'The classic start to a Sunday family lunch (sample placeholder).' } },
+        { pl: 'Śledź w oleju lnianym z cebulką i jabłkiem', en: 'Baltic Herring in Cold-Pressed Linseed Oil', desc: { pl: 'Z chrupiącą cebulką i pieczywem (przykładowa pozycja).', en: 'With crisp onion & apple (sample placeholder).' } },
+        { pl: 'Tatar wołowy z klasycznymi dodatkami', en: 'Classic Polish Beef Tartare', desc: { pl: 'Z ogórkiem kiszonym, grzybkami i cebulką (przykładowa pozycja).', en: 'With pickled cucumber, mushrooms & onion (sample placeholder).' } }
+      ],
+      mains: [
+        { pl: 'Schabowy z kością na smalcu z młodą kapustą', en: 'Golden Bone-In Pork Cutlet (Kotlet Schabowy)', desc: { pl: 'Z ziemniakami z koperkiem i kapustą zasmażaną (przykładowa pozycja).', en: 'With dill potatoes & braised cabbage (sample placeholder).' } },
+        { pl: 'Policzki wołowe duszone w czerwonym winie', en: 'Slow-Braised Beef Cheeks in Red Wine Jus', desc: { pl: 'Z puree ziemniaczanym i pieczonymi warzywami (przykładowa pozycja).', en: 'With silky mash & roasted root vegetables (sample placeholder).' } },
+        { pl: 'Pierś z kaczki z sosem wiśniowym i kopytkami', en: 'Seared Duck Breast with Cherry Jus & Kopytka', desc: { pl: 'Polska klasyka w eleganckim wydaniu (przykładowa pozycja).', en: 'Refined Polish favourite with potato dumplings (sample placeholder).' } },
+        { pl: 'Sandacz na maśle z sosem koperkowym', en: 'Pan-Fried Pike-Perch with Dill Cream Sauce', desc: { pl: 'Regionalna ryba z sezonowymi warzywami (przykładowa pozycja).', en: 'Regional freshwater catch with seasonal greens (sample placeholder).' } }
+      ],
+      tasting: [
+        { pl: 'Niedzielny stół rodzinny (zestaw dla 4 osób)', en: 'Sunday Family Table Set (For 4 Guests)', desc: { pl: 'Wspólna waza rosołu, wybór mięs i dodatków — menu do ustalenia.', en: 'Shared tureen of broth, roast platter & seasonal sides — owner to confirm set.' } },
+        { pl: 'Menu grupowe dla wycieczek i firm (10+ osób)', en: 'Curated Group & Corporate Polish Menu (10+ Guests)', desc: { pl: '2- lub 3-daniowe zestawy przygotowane na ustaloną godzinę.', en: '2- or 3-course Polish menus served seamlessly on schedule.' } }
+      ]
+    };
+
+    const I18N = {
+      en: {
+        navMenu: 'Seasonal Menu', navGroups: 'Family & Groups',
+        kicker: 'ul. Garbary 2/4 • Old Town Gdańsk',
+        heroTitle: 'Refined Polish Hospitality in the Heart of Old Gdańsk',
+        heroLead: 'Trusted by nearly 4,000 Google reviewers for generous traditional Polish cuisine, Sunday family lunches, and welcoming Old Town dining — now with an owned, fast-loading digital home.',
+        ctaBook: 'Reserve / Group Enquiry', ctaMenu: 'View Sample Menu',
+        cardHead: 'Verified Guest Trust', lblAddr: 'Address:', lblTel: 'Phone:', lblHours: 'Hours:', valHours: 'Owner to confirm current hours',
+        menuSubTag: 'Traditional & Seasonal Kitchen', menuTitle: 'Polish Classics & Tasting Highlights', menuLead: 'Replacing slow third-party directory pages with a clear, bilingual menu experience built for mobile guests.',
+        sampleNote: 'Sample Menu Preview: Dishes below are concept placeholders with pricing to be confirmed by the owner. No unverified prices are displayed.',
+        tSoups: 'Soups & Starters', tMains: 'Classic Polish Mains', tTasting: 'Sunday & Group Platters',
+        grpTitle: 'Family Dinners & Group Table Enquiries', grpSub: 'Visiting Gdańsk for a weekend from Warsaw, Silesia, or abroad? Reserve a table for Sunday dinner, family celebrations, or organised Old Town groups.',
+        fName: 'Your Name', fSize: 'Party Size', fDate: 'Date', fPhone: 'Phone / Email', fSubmit: 'Send Enquiry (Demo Preview)',
+        locTitle: 'Direct Contact & Directions', locCopy: 'Situated on ul. Garbary 2/4 — a quiet, central Old Town lane just steps from ul. Długa and the Great Armoury.',
+        mapsBtn: 'Open in Google Maps →', mobCall: 'Call +48 663 334 300', mobMap: 'Directions', priceTbc: 'Price TBC'
+      },
+      pl: {
+        navMenu: 'Menu sezonowe', navGroups: 'Rodziny i Grupy',
+        kicker: 'ul. Garbary 2/4 • Główne Miasto, Gdańsk',
+        heroTitle: 'Klasyczna polska gościnność w sercu Starego Gdańska',
+        heroLead: 'Doceniana w blisko 4 000 opinii Google za tradycyjną kuchnię polską, rodzinne obiady i serdeczną obsługę — teraz z własną, szybką stroną internetową.',
+        ctaBook: 'Rezerwacja / Zapytanie grupowe', ctaMenu: 'Zobacz przykładowe menu',
+        cardHead: 'Potwierdzone zaufanie gości', lblAddr: 'Adres:', lblTel: 'Telefon:', lblHours: 'Godziny:', valHours: 'Do potwierdzenia przez właściciela',
+        menuSubTag: 'Kuchnia tradycyjna i sezonowa', menuTitle: 'Polska klasyka i propozycje szefa', menuLead: 'Przejrzysta, dwujęzyczna karta zastępująca wolne katalogi zewnętrzne.',
+        sampleNote: 'Podgląd przykładowego menu: poniższe dania są poglądowe, a ceny zostaną uzupełnione po potwierdzeniu przez właściciela.',
+        tSoups: 'Zupy i przystawki', tMains: 'Polskie dania główne', tTasting: 'Obiady rodzinne i grupy',
+        grpTitle: 'Obiady rodzinne i rezerwacje grupowe', grpSub: 'Planujesz weekend w Gdańsku z Warszawy, Śląska lub zagranicy? Zarezerwuj stolik na rodzinny obiad lub spotkanie grupowe.',
+        fName: 'Imię i nazwisko', fSize: 'Liczba osób', fDate: 'Data', fPhone: 'Telefon / E-mail', fSubmit: 'Wyślij zapytanie (Podgląd)',
+        locTitle: 'Kontakt i dojazd', locCopy: 'Znajdziesz nas przy ul. Garbary 2/4 — spokojnej, centralnej uliczce kilka kroków od ul. Długiej i Wielkiej Zbrojowni.',
+        mapsBtn: 'Otwórz w Google Maps →', mobCall: 'Zadzwoń', mobMap: 'Dojazd', priceTbc: 'Cena do potw.'
+      }
+    };
+
+    let lang = 'en', course = 'soups';
+    function render() {
+      document.getElementById('dishList').innerHTML = COURSES[course].map(d => `
+        <article class="dish-row">
+          <div><h3>${d[lang]}</h3><p>${d.desc[lang]}</p></div>
+          <div class="price">${I18N[lang].priceTbc}</div>
+        </article>
+      `).join('');
+    }
+    function applyLang(l) {
+      lang = l; document.documentElement.lang = l;
+      document.querySelectorAll('.lang-btn-group button').forEach(b => b.classList.toggle('active', b.dataset.lang === l));
+      document.querySelectorAll('[data-i18n]').forEach(el => { if (I18N[l][el.dataset.i18n]) el.textContent = I18N[l][el.dataset.i18n]; });
+      render();
+    }
+    document.querySelectorAll('.lang-btn-group button').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
+    document.querySelectorAll('#courseTabs .c-tab').forEach(b => b.addEventListener('click', () => {
+      course = b.dataset.course;
+      document.querySelectorAll('#courseTabs .c-tab').forEach(x => x.classList.toggle('active', x === b));
+      render();
+    }));
+    applyLang('en');
+  </script>
+</body>
+</html>

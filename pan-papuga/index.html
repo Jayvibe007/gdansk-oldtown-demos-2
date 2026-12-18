@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27><rect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230c0f14%27/><text x=%2716%27 y=%2722%27 text-anchor=%27middle%27 font-size=%2718%27 fill=%27%23eab308%27>G</text></svg>" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pan Papuga — Tropical Bistro, Pizza &amp; Cocktail Bar | ul. Długa 81/83, Gdańsk</title>
+  <meta name="description" content="Pan Papuga on ul. Długa 81/83 by the Golden Gate (Złota Brama), Gdańsk. Rated #4 of 896 on Tripadvisor (4.9/5) and 4.7★ on Google (3,379 reviews). Jungle vibes, wood-fired pizza & cocktails." />
+  <meta property="og:title" content="Pan Papuga — Jungle Bistro, Pizza & Cocktails on ul. Długa, Gdańsk" />
+  <meta property="og:description" content="#4 of 896 on Tripadvisor (4.9/5) & 4.7★ across 3,379 Google reviews. Right by Gdańsk's Golden Gate." />
+  <meta property="og:type" content="restaurant" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Pan Papuga",
+    "servesCuisine": ["Pizza", "Bistro", "Cocktails", "International"],
+    "telephone": "+48 798 648 900",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Długa 81/83",
+      "addressLocality": "Gdańsk",
+      "postalCode": "80-831",
+      "addressCountry": "PL"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.7",
+      "reviewCount": "3379",
+      "bestRating": "5"
+    },
+    "sameAs": [
+      "https://www.instagram.com/panpapuga_gdansk/",
+      "https://pan-papuga.menu.pl/"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --palm: #0e3b2e;
+      --palm-dark: #08261d;
+      --palm-soft: #175442;
+      --coral: #eb5e41;
+      --coral-deep: #d34a2e;
+      --sun: #f6c453;
+      --cream: #fff9f0;
+      --cream-warm: #f5ecdc;
+      --ink: #16241f;
+      --muted: #52635c;
+      --display: 'Fraunces', Georgia, serif;
+      --sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.55;
+      overflow-x: hidden;
+      padding-bottom: 74px;
+    }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+
+    .demo-ribbon {
+      background: var(--palm-dark);
+      color: #d6e4de;
+      font-size: 12px;
+      padding: 8px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .demo-ribbon button {
+      background: rgba(255,255,255,0.1);
+      border: 0;
+      color: #fff;
+      border-radius: 999px;
+      padding: 3px 9px;
+      cursor: pointer;
+    }
+    .demo-ribbon.hidden { display: none; }
+
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255, 249, 240, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(14, 59, 46, 0.12);
+    }
+    .nav-wrap {
+      max-width: 1140px; margin: 0 auto; padding: 12px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--palm); }
+    .brand-title { font-family: var(--display); font-size: 24px; font-weight: 700; line-height: 1; }
+    .brand-sub { display: block; font-size: 11px; color: var(--coral-deep); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+    .nav-links { display: none; gap: 22px; }
+    .nav-links a { text-decoration: none; color: var(--palm); font-size: 14px; font-weight: 600; }
+    .nav-links a:hover { color: var(--coral); }
+    @media (min-width: 800px) { .nav-links { display: flex; } }
+
+    .lang-pill {
+      display: inline-flex; background: var(--cream-warm); border-radius: 999px; padding: 3px;
+    }
+    .lang-pill button {
+      border: 0; background: transparent; padding: 5px 12px; border-radius: 999px;
+      font-size: 12px; font-weight: 700; cursor: pointer; color: var(--palm);
+    }
+    .lang-pill button.active { background: var(--palm); color: var(--cream); }
+
+    /* Hero */
+    .hero {
+      background:
+        radial-gradient(circle at 88% 15%, rgba(235, 94, 65, 0.28), transparent 42%),
+        radial-gradient(circle at 12% 85%, rgba(246, 196, 83, 0.2), transparent 45%),
+        linear-gradient(155deg, var(--palm) 0%, #124838 60%, var(--palm-dark) 100%);
+      color: var(--cream);
+      padding: 58px 18px 68px;
+      border-bottom-left-radius: 28px;
+      border-bottom-right-radius: 28px;
+    }
+    .container { max-width: 1140px; margin: 0 auto; }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: center; }
+    @media (min-width: 860px) {
+      .hero { padding: 80px 24px 88px; }
+      .hero-grid { grid-template-columns: 1.2fr 0.8fr; gap: 44px; }
+    }
+    .award-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(246, 196, 83, 0.18);
+      border: 1px solid rgba(246, 196, 83, 0.45);
+      color: var(--sun);
+      padding: 6px 14px; border-radius: 999px;
+      font-size: 12px; font-weight: 700; margin-bottom: 18px;
+    }
+    h1 {
+      font-family: var(--display);
+      font-size: clamp(38px, 6.5vw, 66px);
+      line-height: 1.03; margin: 0 0 18px;
+    }
+    h1 span { color: var(--sun); }
+    .hero p.lead { font-size: 16px; color: #d5e5de; max-width: 560px; margin: 0 0 28px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 22px; border-radius: 999px; font-size: 14px; font-weight: 700;
+      text-decoration: none; border: 2px solid transparent; cursor: pointer;
+    }
+    .btn-coral { background: var(--coral); color: #fff; }
+    .btn-coral:hover { background: var(--coral-deep); }
+    .btn-light { background: rgba(255,255,255,0.1); color: var(--cream); border-color: rgba(255,255,255,0.28); }
+    .btn-light:hover { background: rgba(255,255,255,0.18); }
+
+    .jungle-card {
+      background: var(--cream); color: var(--ink);
+      border-radius: 22px; padding: 26px;
+      box-shadow: 0 24px 48px rgba(5, 22, 16, 0.35);
+    }
+    .stat-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 18px; }
+    .stat {
+      background: var(--cream-warm); border-radius: 14px; padding: 14px;
+    }
+    .stat strong { display: block; font-family: var(--display); font-size: 28px; color: var(--palm); line-height: 1.1; }
+    .stat span { font-size: 12px; color: var(--muted); }
+    .quick-meta { font-size: 13px; display: grid; gap: 8px; color: var(--ink); }
+
+    section { padding: 64px 18px; }
+    @media (min-width: 860px) { section { padding: 80px 24px; } }
+    .sec-head { margin-bottom: 28px; max-width: 660px; }
+    .sec-head .eyebrow { color: var(--coral-deep); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; }
+    .sec-head h2 { font-family: var(--display); font-size: clamp(30px, 5vw, 46px); margin: 6px 0 10px; color: var(--palm); line-height: 1.08; }
+    .sec-head p { margin: 0; color: var(--muted); }
+
+    /* Menu filter pills */
+    .notice {
+      background: #fff3e6; border: 1px solid #f2c4a6; color: #7b3618;
+      padding: 12px 16px; border-radius: 14px; font-size: 13px; margin-bottom: 22px;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .pill {
+      border: 1.5px solid rgba(14, 59, 46, 0.22); background: #fff; color: var(--palm);
+      padding: 9px 16px; border-radius: 999px; font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .pill.active { background: var(--palm); color: var(--cream); border-color: var(--palm); }
+
+    .cards { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 760px) { .cards { grid-template-columns: repeat(2, 1fr); } }
+    .item-card {
+      background: #fff; border: 1px solid rgba(14, 59, 46, 0.12);
+      border-radius: 18px; padding: 20px 22px;
+      display: flex; justify-content: space-between; gap: 14px;
+    }
+    .item-card h3 { font-family: var(--display); font-size: 21px; margin: 0 0 6px; color: var(--palm); }
+    .item-card p { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+    .chip { display: inline-block; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--cream-warm); color: var(--palm); }
+    .price-tag { font-size: 12px; font-weight: 700; color: var(--coral-deep); white-space: nowrap; }
+
+    /* Location & Ordering Banner */
+    .order-banner {
+      background: var(--palm); color: var(--cream); border-radius: 24px; padding: 32px 24px;
+      display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center;
+    }
+    @media (min-width: 820px) { .order-banner { grid-template-columns: 1.3fr 0.7fr; padding: 42px 38px; } }
+    .order-banner h2 { font-family: var(--display); font-size: clamp(28px, 4vw, 40px); margin: 0 0 10px; }
+    .order-banner p { margin: 0; color: #cde0d8; font-size: 15px; }
+
+    footer {
+      background: var(--palm-dark); color: #b9cec5; padding: 34px 18px; font-size: 13px;
+    }
+    footer .foot { max-width: 1140px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; }
+    footer a { color: var(--sun); text-decoration: none; }
+
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--palm-dark); padding: 10px 12px;
+      display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px;
+      border-top: 2px solid var(--coral);
+    }
+    .mobile-bar a {
+      text-align: center; padding: 10px 6px; border-radius: 999px;
+      font-size: 12px; font-weight: 700; text-decoration: none;
+    }
+    .mobile-bar a.primary { background: var(--coral); color: #fff; }
+    .mobile-bar a.secondary { background: rgba(255,255,255,0.12); color: var(--cream); }
+    @media (min-width: 768px) { .mobile-bar { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="demo-ribbon" id="demoRibbon">
+    <span>Concept Demo prepared for <strong>Pan Papuga</strong> — built with verified public info &amp; sample placeholders.</span>
+    <button type="button" onclick="document.getElementById('demoRibbon').classList.add('hidden')" aria-label="Dismiss">✕</button>
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" fill="#0e3b2e"/>
+          <path d="M13 26c0-8 5-14 11-14 3 0 5 2 5 4-3 1-5 3-5 6 0 4-3 7-7 7h-4v-3z" fill="#eb5e41"/>
+          <path d="M24 14c3 0 5 1 6 3-2 1-4 1-6 0v-3z" fill="#f6c453"/>
+          <circle cx="21" cy="17" r="1.5" fill="#fff9f0"/>
+        </svg>
+        <div>
+          <span class="brand-title">Pan Papuga</span>
+          <span class="brand-sub">ul. Długa 81/83 • Złota Brama</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#highlights" data-i18n="navMenu">Pizza &amp; Bar</a>
+        <a href="#visit" data-i18n="navVisit">Order &amp; Visit</a>
+      </nav>
+      <div class="lang-pill">
+        <button type="button" data-lang="pl">PL</button>
+        <button type="button" data-lang="en" class="active">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="award-pill">★ #4 of 896 on Tripadvisor (4.9/5) • 3,379 Google Reviews</div>
+          <h1 data-i18n="heroTitle">Jungle Vibes, <span>Wood-Fired Pizza</span> &amp; Cocktails on ul. Długa</h1>
+          <p class="lead" data-i18n="heroLead">Right beside Gdańsk’s Golden Gate (Złota Brama) at ul. Długa 81/83. Lush botanical energy, crowd-pleasing pizzas, bistro plates, and vibrant cocktails — now with a brand-first site in Polish &amp; English.</p>
+          <div class="btn-row">
+            <a class="btn btn-coral" href="#highlights" data-i18n="ctaMenu">Explore Highlights</a>
+            <a class="btn btn-light" target="_blank" rel="noopener" href="https://pan-papuga.menu.pl/" data-i18n="ctaOrder">Order Online (Menu.pl) ↗</a>
+          </div>
+        </div>
+        <aside class="jungle-card">
+          <div class="stat-pair">
+            <div class="stat"><strong>4.7 ★</strong><span>Google (3,379 reviews)</span></div>
+            <div class="stat"><strong>4.9 / 5</strong><span>Tripadvisor (#4 of 896)</span></div>
+          </div>
+          <div class="quick-meta">
+            <div><strong data-i18n="lblAddr">Address:</strong> ul. Długa 81/83 (Złota Brama), 80-831 Gdańsk</div>
+            <div><strong data-i18n="lblTel">Phone:</strong> <a href="tel:+48798648900" style="color:var(--coral-deep);font-weight:700;text-decoration:none;">+48 798 648 900</a></div>
+            <div><strong data-i18n="lblHours">Hours:</strong> <span data-i18n="valHours">Owner to confirm current hours</span></div>
+            <div><strong>Instagram:</strong> <a target="_blank" rel="noopener" href="https://www.instagram.com/panpapuga_gdansk/" style="color:var(--palm);font-weight:700;">@panpapuga_gdansk</a></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="highlights">
+      <div class="container">
+        <div class="sec-head">
+          <div class="eyebrow" data-i18n="menuEyebrow">Tropical Bistro &amp; Pizza Bar</div>
+          <h2 data-i18n="menuTitle">Crowd Favourites &amp; Cocktails</h2>
+          <p data-i18n="menuSub">Filter between wood-fired pizzas, vibrant bistro plates, and tropical bar pours.</p>
+        </div>
+        <div class="notice" data-i18n="sampleNotice">
+          <strong>Sample Highlights:</strong> Items below are illustrative concept placeholders. For live ordering &amp; confirmed prices, use the official Menu.pl link or confirm with the owner.
+        </div>
+        <div class="pills" id="filterPills">
+          <button class="pill active" data-cat="all" data-i18n="fAll">All</button>
+          <button class="pill" data-cat="pizza" data-i18n="fPizza">Wood-Fired Pizza</button>
+          <button class="pill" data-cat="bistro" data-i18n="fBistro">Bistro Plates</button>
+          <button class="pill" data-cat="cocktails" data-i18n="fCocktails">Jungle Cocktails</button>
+        </div>
+        <div class="cards" id="menuCards"></div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container">
+        <div class="order-banner">
+          <div>
+            <h2 data-i18n="banTitle">Dine in by the Golden Gate or Order Online</h2>
+            <p data-i18n="banCopy">Steps from ul. Długa’s Royal Way — ideal for groups, date nights, and weekend visitors. Tap below to call for a table, get walking directions, or open the Menu.pl ordering page.</p>
+          </div>
+          <div class="btn-row" style="justify-content:flex-start;">
+            <a class="btn btn-coral" target="_blank" rel="noopener" href="https://pan-papuga.menu.pl/" data-i18n="ctaOrder">Order Online (Menu.pl) ↗</a>
+            <a class="btn btn-light" href="tel:+48798648900">+48 798 648 900</a>
+            <a class="btn btn-light" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Pan+Papuga+D%C5%82uga+81%2F83+Gda%C5%84sk" data-i18n="ctaMaps">Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div><strong>Pan Papuga</strong> • ul. Długa 81/83, 80-831 Gdańsk • <a href="tel:+48798648900">+48 798 648 900</a></div>
+      <div>Verified public ratings: Google 4.7★ (3,379) • Tripadvisor 4.9/5 (#4 of 896) • Concept Demo</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="primary" href="tel:+48798648900" data-i18n="mobCall">Call</a>
+    <a class="secondary" target="_blank" rel="noopener" href="https://pan-papuga.menu.pl/" data-i18n="mobOrder">Order</a>
+    <a class="secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Pan+Papuga+D%C5%82uga+81%2F83+Gda%C5%84sk" data-i18n="mobMap">Map</a>
+  </div>
+
+  <script>
+    const ITEMS = [
+      { cat: 'pizza', chip: 'Wood-Fired', pl: 'Pizza Burrata & Pomidorki Koktajlowe', en: 'Wood-Fired Burrata & Heirloom Tomato Pizza', desc: { pl: 'Puszysty rant, świeża bazylia i oliwa (przykładowa pozycja).', en: 'Blistered crust, creamy burrata & basil oil (sample placeholder).' } },
+      { cat: 'pizza', chip: 'Spicy', pl: 'Pizza Diavola z pikantnym salami i miodem', en: 'Spicy Salami & Hot-Honey Pizza', desc: { pl: 'Włoskie salami, mozzarella fior di latte i chili (przykładowa pozycja).', en: 'Italian salami, fior di latte & chili honey drizzle (sample placeholder).' } },
+      { cat: 'bistro', chip: 'Sharing', pl: 'Talerz przekąsek „Jungle” dla dwojga', en: 'Tropical Bistro Sharing Board', desc: { pl: 'Idealny start na ul. Długiej do koktajli (przykładowa pozycja).', en: 'Built for groups & cocktail pairings on ul. Długa (sample placeholder).' } },
+      { cat: 'bistro', chip: 'Bistro', pl: 'Soczysty burger bistro z frytkami z batata', en: 'House Bistro Burger & Sweet Potato Fries', desc: { pl: 'Z autorskim sosem i chrupiącymi dodatkami (przykładowa pozycja).', en: 'With house sauce & crisp slaw (sample placeholder).' } },
+      { cat: 'cocktails', chip: 'Signature', pl: 'Papuga Passionfruit Spritz', en: 'Papuga Passionfruit & Prosecco Spritz', desc: { pl: 'Orzeźwiający egzotyczny koktajl (przykładowa pozycja).', en: 'Bright tropical spritz for ul. Długa afternoons (sample placeholder).' } },
+      { cat: 'cocktails', chip: 'Tropical', pl: 'Smoky Pineapple & Rum Sour', en: 'Smoky Pineapple & Spiced Rum Sour', desc: { pl: 'Ananas, limonka i karaibski rum (przykładowa pozycja).', en: 'Charred pineapple, lime & spiced rum (sample placeholder).' } }
+    ];
+
+    const I18N = {
+      en: {
+        navMenu: 'Pizza & Bar', navVisit: 'Order & Visit',
+        heroTitle: 'Jungle Vibes, Wood-Fired Pizza & Cocktails on ul. Długa',
+        heroLead: 'Right beside Gdańsk’s Golden Gate (Złota Brama) at ul. Długa 81/83. Lush botanical energy, crowd-pleasing pizzas, bistro plates, and vibrant cocktails — now with a brand-first site in Polish & English.',
+        ctaMenu: 'Explore Highlights', ctaOrder: 'Order Online (Menu.pl) ↗',
+        lblAddr: 'Address:', lblTel: 'Phone:', lblHours: 'Hours:', valHours: 'Owner to confirm current hours',
+        menuEyebrow: 'Tropical Bistro & Pizza Bar', menuTitle: 'Crowd Favourites & Cocktails', menuSub: 'Filter between wood-fired pizzas, vibrant bistro plates, and tropical bar pours.',
+        sampleNotice: 'Sample Highlights: Items below are illustrative concept placeholders. For live ordering & confirmed prices, use the official Menu.pl link or confirm with the owner.',
+        fAll: 'All', fPizza: 'Wood-Fired Pizza', fBistro: 'Bistro Plates', fCocktails: 'Jungle Cocktails',
+        banTitle: 'Dine in by the Golden Gate or Order Online',
+        banCopy: 'Steps from ul. Długa’s Royal Way — ideal for groups, date nights, and weekend visitors. Tap below to call for a table, get walking directions, or open the Menu.pl ordering page.',
+        ctaMaps: 'Google Maps', mobCall: 'Call', mobOrder: 'Order', mobMap: 'Map', priceTbc: 'Price TBC'
+      },
+      pl: {
+        navMenu: 'Pizza i Bar', navVisit: 'Zamów i Odwiedź',
+        heroTitle: 'Klimat Jungle, Pizza z Pieca i Koktajle przy ul. Długiej',
+        heroLead: 'Tuż obok Złotej Bramy przy ul. Długiej 81/83. Tropikalny klimat, świetna pizza, dania bistro i kolorowe koktajle — teraz z własną stroną po polsku i angielsku.',
+        ctaMenu: 'Zobacz menu', ctaOrder: 'Zamów online (Menu.pl) ↗',
+        lblAddr: 'Adres:', lblTel: 'Telefon:', lblHours: 'Godziny:', valHours: 'Do potwierdzenia przez właściciela',
+        menuEyebrow: 'Tropikalne Bistro i Pizza Bar', menuTitle: 'Hity kuchni i koktajle', menuSub: 'Przełącz pomiędzy pizzą, daniami bistro i autorskimi koktajlami.',
+        sampleNotice: 'Przykładowe propozycje: poniższe dania są poglądowe w wersji demo. Aktualne ceny i zamówienia online dostępne są na Menu.pl lub do potwierdzenia przez właściciela.',
+        fAll: 'Wszystkie', fPizza: 'Pizza z pieca', fBistro: 'Dania Bistro', fCocktails: 'Koktajle Jungle',
+        banTitle: 'Wpadnij przy Złotej Bramie lub zamów online',
+        banCopy: 'W samym sercu Traktu Królewskiego — idealnie na spotkanie ze znajomymi, kolację lub drinka. Zadzwoń po stolik albo przejdź do zamówień Menu.pl.',
+        ctaMaps: 'Google Maps', mobCall: 'Zadzwoń', mobOrder: 'Zamów', mobMap: 'Mapa', priceTbc: 'Cena do potw.'
+      }
+    };
+
+    let lang = 'en', cat = 'all';
+    function render() {
+      const list = cat === 'all' ? ITEMS : ITEMS.filter(x => x.cat === cat);
+      document.getElementById('menuCards').innerHTML = list.map(i => `
+        <article class="item-card">
+          <div>
+            <h3>${i[lang]}</h3>
+            <p>${i.desc[lang]}</p>
+            <span class="chip">${i.chip}</span>
+          </div>
+          <div class="price-tag">${I18N[lang].priceTbc}</div>
+        </article>
+      `).join('');
+    }
+    function applyLang(l) {
+      lang = l; document.documentElement.lang = l;
+      document.querySelectorAll('.lang-pill button').forEach(b => b.classList.toggle('active', b.dataset.lang === l));
+      document.querySelectorAll('[data-i18n]').forEach(el => { if (I18N[l][el.dataset.i18n]) el.textContent = I18N[l][el.dataset.i18n]; });
+      render();
+    }
+    document.querySelectorAll('.lang-pill button').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
+    document.querySelectorAll('#filterPills .pill').forEach(b => b.addEventListener('click', () => {
+      cat = b.dataset.cat;
+      document.querySelectorAll('#filterPills .pill').forEach(x => x.classList.toggle('active', x === b));
+      render();
+    }));
+    applyLang('en');
+  </script>
+</body>
+</html>

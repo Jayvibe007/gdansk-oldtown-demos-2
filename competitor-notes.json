@@ -1,0 +1,150 @@
+{
+  "generatedAt": "2026-12-18",
+  "batch": "Batch 2 (Ranks 6-10)",
+  "corridors": {
+    "flightsGDN": [
+      "UK (London, Manchester, Bristol, Edinburgh, Leeds) — high-spend city-break couples, weekend groups & foodies",
+      "Nordics (Stockholm, Oslo, Copenhagen, Gothenburg, Helsinki, Turku, Malmö) — strong year-round dining & craft cocktail spend",
+      "Germany (Frankfurt, Munich, Dortmund, Hamburg) — heritage Old Town diners who value DE language support",
+      "Ireland, Netherlands & Baltics — short-haul leisure & Old Town strolling traffic"
+    ],
+    "roadsAndFerries": [
+      "A1 AmberOne motorway (Łódź, Silesia, Toruń, Czech border) — Polish weekenders & family Sunday lunches",
+      "S7 expressway (Warsaw, Mazovia, Kraków) — high-frequency domestic culinary & bistro travellers",
+      "S6 / A11 corridor (Szczecin, Berlin / Northern Germany) — German weekend drivers",
+      "Stena Line & Polferries (Karlskrona / Nynäshamn → Gdynia / Gdańsk) — Swedish families & group diners"
+    ]
+  },
+  "lanes": [
+    {
+      "rank": 6,
+      "slug": "gdanski-bowke",
+      "prospect": "Gdański Bowke",
+      "lane": "Motława Riverside Polish & Heritage Dining",
+      "competitors": [
+        {
+          "name": "Riverside. Dym i Ogień",
+          "url": "https://riversidegdansk.pl/",
+          "strengths": "Leads immediately with panoramic Motława positioning, crisp seasonal/holiday menus, and fast mobile-first CTAs."
+        },
+        {
+          "name": "Restauracja Goldwasser",
+          "url": "https://goldwasser.pl/",
+          "strengths": "Strong kamienica heritage storytelling, riverside terrace prominence, and high-margin signature regional products."
+        },
+        {
+          "name": "Brovarnia Gdańsk",
+          "url": "https://brovarnia.pl/",
+          "strengths": "Anchors brand in 17th-century granary heritage while actively capturing corporate & holiday group bookings."
+        }
+      ],
+      "takeaways": [
+        "Replace the 19.4s single-JPG menu with an instant, searchable HTML menu so riverside walk-ins on mobile data can scan dishes in 2 seconds.",
+        "Offer PL / EN / DE switching upfront — Motława promenade traffic is heavily German, Nordic, and UK alongside Polish diners.",
+        "Pair Hanseatic maritime heritage with immediate tap-to-call and reservation CTAs above the fold."
+      ],
+      "audienceFit": "Długie Pobrzeże captures maximum GDN inbound footfall (DE, UK, Nordics) plus Swedish ferry & Polish A1/S7 weekenders strolling along the Crane (Żuraw)."
+    },
+    {
+      "rank": 7,
+      "slug": "niesztuka-gdansk",
+      "prospect": "nieSztuka Restaurant & Bar",
+      "lane": "Mariacka Neo-Bistro, Wine & Cocktail Bars",
+      "competitors": [
+        {
+          "name": "Flisak '76",
+          "url": "https://www.flisak76.com/",
+          "strengths": "Turns heritage + mixology identity into a memorable brand story with an immediate booking CTA."
+        },
+        {
+          "name": "Wine Bar Literacka",
+          "url": "https://literacka.wixsite.com/literacka",
+          "strengths": "Owns a distinct Mariacka street presence combining wine, seasonal small plates, and intimate atmosphere."
+        },
+        {
+          "name": "Józef K",
+          "url": "https://wanderlog.com/pl/place/details/1396582/j%C3%B3zef-k",
+          "strengths": "Cult eclectic personality that drives strong organic word-of-mouth and repeat local + city-breaker visits."
+        }
+      ],
+      "takeaways": [
+        "Launch an owned domain to stop losing branded searches to a domain-for-sale page and third-party directories.",
+        "Showcase the 'glocal' neo-bistro + Actor's Bar cocktail identity with an editorial layout that matches Mariacka's gallery aura.",
+        "Keep OpenTable one tap away in the hero and sticky mobile bar so high-intent evening diners convert immediately."
+      ],
+      "audienceFit": "Ideal magnet for Warsaw S7 weekenders, design-conscious Nordic/UK city-breakers from GDN, and Tri-City locals seeking Mariacka evening dining."
+    },
+    {
+      "rank": 8,
+      "slug": "pan-papuga",
+      "prospect": "Pan Papuga",
+      "lane": "Artisan Pizza, Vibrant Bistro & Cocktail Bars",
+      "competitors": [
+        {
+          "name": "Pizza Banda",
+          "url": "https://www.pizzabanda.pl/",
+          "strengths": "Bold, cohesive visual identity that separates craft pizza + cocktails from generic delivery templates."
+        },
+        {
+          "name": "OSTRO. Gdańsk",
+          "url": "https://ostropizza.eatbu.com/?lang=pl",
+          "strengths": "Focused Neapolitan craft positioning with clear location, social proof, and streamlined ordering flow."
+        }
+      ],
+      "takeaways": [
+        "Eliminate the generic Menu.pl 'Are you the owner?' template impression with a vibrant tropical-botanical brand site worthy of #4 of 896 on Tripadvisor.",
+        "Add full PL / EN support and tap-to-call for Długa / Złota Brama tourists who currently hit a Polish-only ordering wall.",
+        "Keep external Menu.pl ordering linked cleanly as a button rather than letting it replace the brand homepage."
+      ],
+      "audienceFit": "Prime Złota Brama / ul. Długa gateway captures high-volume UK, Nordic, and Polish group footfall searching 'best pizza / cocktails Gdańsk Old Town'."
+    },
+    {
+      "rank": 9,
+      "slug": "pierogarnia-stary-mlyn",
+      "prospect": "Pierogarnia Stary Młyn",
+      "lane": "Traditional & Craft Polish Pierogarnias",
+      "competitors": [
+        {
+          "name": "Pierogarnia Mandu",
+          "url": "https://pierogarnia-mandu.pl/en/menu/",
+          "strengths": "Full multilingual HTML menu with clear piece counts, distinct boiled/baked categories, and a 'Dumplings of the Month' seasonal hook."
+        },
+        {
+          "name": "Pierogarnia u Dzika",
+          "url": "https://www.tripadvisor.com/",
+          "strengths": "Warm, hospitable Old Town storytelling that appeals strongly to visiting families and first-time Poland travellers."
+        }
+      ],
+      "takeaways": [
+        "Move beyond a Polish-only Menu.pl template by adding interactive Baked / Boiled / Sweet pierogi tabs with clear Veggie & allergen badges.",
+        "Provide PL / EN / DE language switching so German, Swedish, and UK tourists (2,901 Tripadvisor reviews!) can read fillings effortlessly.",
+        "Add immediate tap-to-call and accessibility-compliant contrast (fixing their Lighthouse Accessibility 69 score)."
+      ],
+      "audienceFit": "Pierogi is the #1 search for first-time international visitors arriving via GDN flights (UK/DE/Nordics) and Swedish ferries, plus Polish families on A1/S7 trips."
+    },
+    {
+      "rank": 10,
+      "slug": "restauracja-dominikanska",
+      "prospect": "Restauracja Dominikańska",
+      "lane": "Classic Polish Old Town Dining",
+      "competitors": [
+        {
+          "name": "Restauracja Kubicki",
+          "url": "https://restauracjakubicki.pl/index.php/en/about-us",
+          "strengths": "Owns its domain, highlights Gdańsk heritage in PL/EN, puts phone number front-and-center, and sells atmosphere."
+        },
+        {
+          "name": "Restauracja Gdańska",
+          "url": "https://restauracjagdanska.pl/",
+          "strengths": "Positions traditional Polish hospitality clearly for both intimate dinners and organized tourist/family groups."
+        }
+      ],
+      "takeaways": [
+        "Replace the slow (LCP 13.1s) third-party restaurants-us.com directory page with a fast, owned domain that captures 3,989 Google reviews' worth of brand equity.",
+        "Present a clear PL/EN seasonal Polish menu structure (with transparent owner-confirmed pricing slots) and a dedicated family/group table enquiry section.",
+        "Highlight Garbary's central Old Town location with instant Google Maps directions and one-tap calling."
+      ],
+      "audienceFit": "Strong pull for Polish A1/S7 domestic weekenders seeking Sunday family dinners plus Nordic, German, and UK travellers wanting authentic Polish cuisine off the main tourist strip."
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27><rect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230c0f14%27/><text x=%2716%27 y=%2722%27 text-anchor=%27middle%27 font-size=%2718%27 fill=%27%23eab308%27>G</text></svg>" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pierogarnia Stary Młyn — Handcrafted Polish Pierogi | ul. Świętego Ducha 64, Gdańsk</title>
+  <meta name="description" content="Pierogarnia Stary Młyn on ul. Świętego Ducha 64, Gdańsk Old Town. Rated 4.7/5 across 2,901 Tripadvisor reviews. Oven-baked, boiled & sweet pierogi with PL/EN/DE menu & tap-to-call." />
+  <meta property="og:title" content="Pierogarnia Stary Młyn — Handcrafted Pierogi in Gdańsk Old Town" />
+  <meta property="og:description" content="2,901 Tripadvisor reviews (4.7/5). Oven-baked, traditional boiled, and sweet handmade pierogi on ul. Świętego Ducha 64." />
+  <meta property="og:type" content="restaurant" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Pierogarnia Stary Młyn",
+    "servesCuisine": ["Polish", "Pierogi", "Traditional"],
+    "telephone": "+48 58 727 71 14",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Świętego Ducha 64",
+      "addressLocality": "Gdańsk",
+      "postalCode": "80-834",
+      "addressCountry": "PL"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.7",
+      "reviewCount": "2901",
+      "bestRating": "5"
+    },
+    "sameAs": [
+      "https://stary-mlyn-gdansk.menu.pl/",
+      "https://www.facebook.com/starymlyn.gdansk"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --linen: #fbf6ec;
+      --linen-deep: #f0e6d2;
+      --rye: #2b1e16;
+      --rye-soft: #4a372b;
+      --terra: #b85432;
+      --terra-dark: #963f22;
+      --wheat: #d8a145;
+      --sage: #3d6b47;
+      --muted: #655549;
+      --serif: 'Playfair Display', Georgia, serif;
+      --sans: 'Nunito Sans', system-ui, -apple-system, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--linen);
+      color: var(--rye);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 74px;
+    }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+
+    .demo-ribbon {
+      background: var(--rye); color: #e8dcc8; font-size: 12px;
+      padding: 8px 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    .demo-ribbon button {
+      background: none; border: 1px solid rgba(232,220,200,0.4); color: #fff;
+      border-radius: 4px; padding: 2px 8px; cursor: pointer;
+    }
+    .demo-ribbon.hidden { display: none; }
+
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(251, 246, 236, 0.96);
+      border-bottom: 1px solid #dfd2bc;
+      backdrop-filter: blur(8px);
+    }
+    .nav-wrap {
+      max-width: 1120px; margin: 0 auto; padding: 12px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--rye); }
+    .brand-name { font-family: var(--serif); font-size: 21px; font-weight: 700; line-height: 1.1; }
+    .brand-sub { display: block; font-size: 11px; color: var(--terra-dark); font-weight: 700; }
+    .lang-bar { display: inline-flex; border: 1px solid #cbbba0; border-radius: 6px; overflow: hidden; }
+    .lang-bar button {
+      border: 0; background: #fff; color: var(--rye); padding: 6px 10px;
+      font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .lang-bar button.active { background: var(--terra); color: #fff; }
+
+    .hero {
+      background:
+        radial-gradient(circle at 80% 18%, rgba(216, 161, 69, 0.24), transparent 45%),
+        linear-gradient(165deg, #332319 0%, #241811 100%);
+      color: var(--linen);
+      padding: 60px 18px 68px;
+      border-bottom: 4px solid var(--wheat);
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 30px; align-items: center; }
+    @media (min-width: 840px) {
+      .hero { padding: 82px 24px 88px; }
+      .hero-grid { grid-template-columns: 1.25fr 0.75fr; gap: 44px; }
+    }
+    .badge-top {
+      display: inline-block; background: rgba(216, 161, 69, 0.18);
+      border: 1px solid rgba(216, 161, 69, 0.5); color: #f2cf8b;
+      padding: 5px 12px; border-radius: 6px; font-size: 12px; font-weight: 700; margin-bottom: 16px;
+    }
+    h1 { font-family: var(--serif); font-size: clamp(36px, 6vw, 60px); line-height: 1.08; margin: 0 0 16px; }
+    .hero p.lead { font-size: 16px; color: #e2d6c3; max-width: 560px; margin: 0 0 26px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 20px; border-radius: 8px; font-size: 14px; font-weight: 700;
+      text-decoration: none; cursor: pointer; border: 2px solid transparent;
+    }
+    .btn-terra { background: var(--terra); color: #fff; }
+    .btn-terra:hover { background: var(--terra-dark); }
+    .btn-cream { background: transparent; border-color: rgba(251,246,236,0.45); color: var(--linen); }
+
+    .mill-box {
+      background: rgba(251, 246, 236, 0.06); border: 1px solid rgba(216, 161, 69, 0.35);
+      border-radius: 14px; padding: 24px;
+    }
+    .mill-box h2 { font-family: var(--serif); font-size: 24px; margin: 0 0 12px; color: #f2cf8b; }
+    .mill-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 14px; }
+    .mill-list li { display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+    .mill-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+
+    section { padding: 62px 18px; }
+    @media (min-width: 840px) { section { padding: 80px 24px; } }
+    .sec-head { max-width: 680px; margin-bottom: 26px; }
+    .sec-head .kicker { color: var(--terra-dark); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; }
+    .sec-head h2 { font-family: var(--serif); font-size: clamp(30px, 5vw, 44px); margin: 6px 0 10px; line-height: 1.12; }
+    .sec-head p { margin: 0; color: var(--muted); }
+
+    /* Interactive Pierogi Style Tabs */
+    .pierogi-sec { background: var(--linen-deep); border-top: 1px solid #dfd2bc; border-bottom: 1px solid #dfd2bc; }
+    .sample-box {
+      background: #fff9ef; border: 1px solid #d9b67a; color: #5e3d12;
+      padding: 12px 16px; border-radius: 8px; font-size: 13px; margin-bottom: 20px;
+    }
+    .style-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+    .style-btn {
+      padding: 11px 18px; border-radius: 8px; border: 2px solid #cbbba0;
+      background: #fff; color: var(--rye); font-size: 14px; font-weight: 700; cursor: pointer;
+    }
+    .style-btn.active { background: var(--rye); color: #f6d799; border-color: var(--rye); }
+
+    .veg-toggle {
+      display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700;
+      color: var(--sage); margin-bottom: 22px; cursor: pointer;
+    }
+
+    .pierogi-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 760px) { .pierogi-grid { grid-template-columns: repeat(2, 1fr); } }
+    .p-card {
+      background: #fff; border: 1px solid #dfd2bc; border-radius: 12px;
+      padding: 18px 20px; display: flex; justify-content: space-between; gap: 12px;
+    }
+    .p-card h3 { font-family: var(--serif); font-size: 20px; margin: 0 0 5px; }
+    .p-card p { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 4px; background: #f2e8d5; color: var(--rye-soft); }
+    .tag.veg { background: #e3f1e6; color: var(--sage); }
+    .p-price { font-size: 12px; font-weight: 700; color: var(--terra-dark); white-space: nowrap; }
+
+    .visit-box {
+      background: #fff; border: 1px solid #dfd2bc; border-radius: 16px; padding: 28px;
+      display: grid; grid-template-columns: 1fr; gap: 22px; align-items: center;
+    }
+    @media (min-width: 800px) { .visit-box { grid-template-columns: 1.2fr 0.8fr; } }
+
+    footer { background: var(--rye); color: #cbbba7; padding: 34px 18px; font-size: 13px; }
+    footer .foot { max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; }
+    footer a { color: #f2cf8b; text-decoration: none; }
+
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--rye); border-top: 2px solid var(--wheat);
+      padding: 10px 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+    }
+    .mobile-bar a { text-align: center; padding: 11px 8px; border-radius: 6px; font-size: 13px; font-weight: 700; text-decoration: none; }
+    .mobile-bar a.call { background: var(--terra); color: #fff; }
+    .mobile-bar a.maps { background: rgba(255,255,255,0.12); color: var(--linen); }
+    @media (min-width: 768px) { .mobile-bar { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="demo-ribbon" id="demoRibbon">
+    <span>Concept Demo prepared for <strong>Pierogarnia Stary Młyn</strong> — built with verified public info &amp; sample placeholders.</span>
+    <button type="button" onclick="document.getElementById('demoRibbon').classList.add('hidden')" aria-label="Dismiss">✕</button>
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="16" stroke="#b85432" stroke-width="2"/>
+          <circle cx="20" cy="20" r="5" fill="#d8a145"/>
+          <path d="M20 4v32M4 20h32M9 9l22 22M31 9L9 31" stroke="#2b1e16" stroke-width="1.6"/>
+        </svg>
+        <div>
+          <span class="brand-name">Pierogarnia Stary Młyn</span>
+          <span class="brand-sub">ul. Świętego Ducha 64 • Gdańsk</span>
+        </div>
+      </a>
+      <div class="lang-bar" role="group" aria-label="Language">
+        <button type="button" data-lang="pl">PL</button>
+        <button type="button" data-lang="en" class="active">EN</button>
+        <button type="button" data-lang="de">DE</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge-top">★ 4.7/5 Tripadvisor (2,901 reviews) • Old Town Gdańsk</div>
+          <h1 data-i18n="heroTitle">Handmade Polish Pierogi — Baked, Boiled &amp; Sweet</h1>
+          <p class="lead" data-i18n="heroLead">Warm Old Town hospitality on ul. Świętego Ducha 64. Explore oven-crisped baked pierogi, traditional boiled dumplings, and sweet fillings in Polish, English, or German — with clear vegetarian &amp; allergen tags.</p>
+          <div class="btn-row">
+            <a class="btn btn-terra" href="#pierogi" data-i18n="ctaMenu">Explore Pierogi Menu</a>
+            <a class="btn btn-cream" href="tel:+48587277114" data-i18n="ctaCall">Call +48 58 727 71 14</a>
+          </div>
+        </div>
+        <aside class="mill-box">
+          <h2 data-i18n="boxTitle">Old Mill Essentials</h2>
+          <ul class="mill-list">
+            <li><span data-i18n="lblAddr">Address</span><span>ul. Świętego Ducha 64, Gdańsk</span></li>
+            <li><span data-i18n="lblTel">Phone</span><span><a href="tel:+48587277114" style="color:#f2cf8b;text-decoration:none;">+48 58 727 71 14</a></span></li>
+            <li><span data-i18n="lblHours">Hours</span><span data-i18n="valHours">Owner to confirm hours</span></li>
+            <li><span data-i18n="lblOrder">Online Menu</span><span><a target="_blank" rel="noopener" href="https://stary-mlyn-gdansk.menu.pl/" style="color:#f2cf8b;">stary-mlyn-gdansk.menu.pl ↗</a></span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="pierogi" class="pierogi-sec">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker" data-i18n="menuKicker">Interactive Pierogi Guide</div>
+          <h2 data-i18n="menuTitle">Choose Your Pierogi Style</h2>
+          <p data-i18n="menuSub">First time trying Polish pierogi? Pick baked (crispy oven dough), traditional boiled, or sweet dessert dumplings below.</p>
+        </div>
+        <div class="sample-box" data-i18n="sampleNotice">
+          <strong>Sample Menu Preview:</strong> Fillings, allergen badges, and piece counts below are illustrative placeholders for this concept demo. Owner to confirm exact fillings, allergens, and prices.
+        </div>
+        <div class="style-tabs" role="tablist">
+          <button class="style-btn active" data-style="baked" data-i18n="tabBaked">Pieczone / Oven-Baked</button>
+          <button class="style-btn" data-style="boiled" data-i18n="tabBoiled">Gotowane / Boiled</button>
+          <button class="style-btn" data-style="sweet" data-i18n="tabSweet">Na Słodko / Sweet</button>
+        </div>
+        <label class="veg-toggle">
+          <input type="checkbox" id="vegOnly" />
+          <span data-i18n="vegFilter">Show Vegetarian options only (V)</span>
+        </label>
+        <div class="pierogi-grid" id="pierogiGrid"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="visit-box">
+          <div>
+            <h2 style="font-family:var(--serif);margin:0 0 8px;font-size:32px;" data-i18n="visitTitle">Visit Us on ul. Świętego Ducha 64</h2>
+            <p style="margin:0;color:var(--muted);" data-i18n="visitCopy">Just moments from St. Mary’s Basilica and the Royal Chapel in Gdańsk Old Town. Call ahead for family tables or order directly through Menu.pl.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-terra" href="tel:+48587277114">+48 58 727 71 14</a>
+            <a class="btn" style="border-color:var(--rye);color:var(--rye);" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Pierogarnia+Stary+M%C5%82yn+%C5%9Awi%C4%99tego+Ducha+64+Gda%C5%84sk" data-i18n="ctaMaps">Google Maps →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div><strong>Pierogarnia Stary Młyn</strong> • ul. Świętego Ducha 64, 80-834 Gdańsk • <a href="tel:+48587277114">+48 58 727 71 14</a></div>
+      <div>Verified public listing: Tripadvisor 4.7/5 (2,901 reviews) • Concept Demo</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="call" href="tel:+48587277114" data-i18n="mobCall">Call +48 58 727 71 14</a>
+    <a class="maps" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Pierogarnia+Stary+M%C5%82yn+%C5%9Awi%C4%99tego+Ducha+64+Gda%C5%84sk" data-i18n="mobMap">Directions</a>
+  </div>
+
+  <script>
+    const PIEROGI = [
+      { style: 'baked', veg: false, allergens: ['Gluten', 'Dairy'], pl: 'Pieczone z kaczką i jabłkiem', en: 'Oven-Baked Duck & Apple Pierogi', de: 'Gebackene Pierogi mit Ente & Apfel', desc: { pl: 'Złociste ciasto z pieca, sos żurawinowy (przykładowa pozycja).', en: 'Golden oven-crisped pastry with cranberry dip (sample placeholder).', de: 'Goldbrauner Ofenteig mit Preiselbeersoße (Beispielposition).' } },
+      { style: 'baked', veg: true, allergens: ['Gluten', 'Dairy'], pl: 'Pieczone ze szpinakiem, fetą i czosnkiem', en: 'Oven-Baked Spinach, Feta & Garlic', de: 'Gebackene Pierogi mit Spinat & Feta', desc: { pl: 'Chrupiące z zewnątrz, kremowe w środku (przykładowa pozycja).', en: 'Crisp crust with creamy herb filling (sample placeholder).', de: 'Knuspriger Teig mit cremiger Füllung (Beispielposition).' } },
+      { style: 'boiled', veg: true, allergens: ['Gluten', 'Dairy'], pl: 'Klasyczne Ruskie (twaróg, ziemniaki, cebulka)', en: 'Traditional Ruskie (Cottage Cheese & Potato)', de: 'Klassische Ruskie (Quark & Kartoffeln)', desc: { pl: 'Ręcznie lepione z prażoną cebulką (przykładowa pozycja).', en: 'Hand-pinched with golden fried onion (sample placeholder).', de: 'Handgemacht mit gerösteten Zwiebeln (Beispielposition).' } },
+      { style: 'boiled', veg: true, allergens: ['Gluten'], pl: 'Z kapustą i grzybami leśnymi', en: 'Sauerkraut & Wild Forest Mushroom', de: 'Mit Sauerkraut & Waldpilzen', desc: { pl: 'Aromatyczny polski klasyk (przykładowa pozycja).', en: 'Rich, earthy Polish classic (sample placeholder).', de: 'Aromatischer polnischer Klassiker (Beispielposition).' } },
+      { style: 'boiled', veg: false, allergens: ['Gluten'], pl: 'Z mięsem i majerankiem', en: 'Slow-Braised Pork & Beef with Marjoram', de: 'Mit geschmortem Fleisch & Majoran', desc: { pl: 'Tradycyjny farsz domowy (przykładowa pozycja).', en: 'Traditional homestyle meat filling (sample placeholder).', de: 'Traditionelle Fleischfüllung (Beispielposition).' } },
+      { style: 'sweet', veg: true, allergens: ['Gluten', 'Dairy'], pl: 'Na słodko z jagodami i śmietaną', en: 'Sweet Wild Blueberry & Sweet Cream', de: 'Süße Pierogi mit Blaubeeren & Sahne', desc: { pl: 'Ulubiony deser polskich rodzin (przykładowa pozycja).', en: 'Beloved Polish dessert classic (sample placeholder).', de: 'Beliebter polnischer Dessertklassiker (Beispielposition).' } },
+      { style: 'sweet', veg: true, allergens: ['Gluten', 'Dairy', 'Nuts'], pl: 'Z serem, wanilią i prażonym jabłkiem', en: 'Sweet Farmer’s Cheese, Vanilla & Spiced Apple', de: 'Mit Quark, Vanille & Zimtapfel', desc: { pl: 'Podawane z nutą cynamonu (przykładowa pozycja).', en: 'Served warm with cinnamon sugar (sample placeholder).', de: 'Warm serviert mit Zimtzucker (Beispielposition).' } }
+    ];
+
+    const I18N = {
+      en: {
+        heroTitle: 'Handmade Polish Pierogi — Baked, Boiled & Sweet',
+        heroLead: 'Warm Old Town hospitality on ul. Świętego Ducha 64. Explore oven-crisped baked pierogi, traditional boiled dumplings, and sweet fillings in Polish, English, or German — with clear vegetarian & allergen tags.',
+        ctaMenu: 'Explore Pierogi Menu', ctaCall: 'Call +48 58 727 71 14',
+        boxTitle: 'Old Mill Essentials', lblAddr: 'Address', lblTel: 'Phone', lblHours: 'Hours', valHours: 'Owner to confirm hours', lblOrder: 'Online Menu',
+        menuKicker: 'Interactive Pierogi Guide', menuTitle: 'Choose Your Pierogi Style', menuSub: 'First time trying Polish pierogi? Pick baked (crispy oven dough), traditional boiled, or sweet dessert dumplings below.',
+        sampleNotice: 'Sample Menu Preview: Fillings, allergen badges, and piece counts below are illustrative placeholders for this concept demo. Owner to confirm exact fillings, allergens, and prices.',
+        tabBaked: 'Pieczone / Oven-Baked', tabBoiled: 'Gotowane / Boiled', tabSweet: 'Na Słodko / Sweet',
+        vegFilter: 'Show Vegetarian options only (V)', visitTitle: 'Visit Us on ul. Świętego Ducha 64',
+        visitCopy: 'Just moments from St. Mary’s Basilica and the Royal Chapel in Gdańsk Old Town. Call ahead for family tables or order directly through Menu.pl.',
+        ctaMaps: 'Google Maps →', mobCall: 'Call +48 58 727 71 14', mobMap: 'Directions', priceTbc: 'Price TBC'
+      },
+      pl: {
+        heroTitle: 'Ręcznie lepione pierogi — z pieca, z wody i na słodko',
+        heroLead: 'Ciepła, domowa gościnność przy ul. Świętego Ducha 64. Wybierz chrupiące pierogi pieczone, klasyczne gotowane lub słodkie — z czytelnymi oznaczeniami wege i alergenów.',
+        ctaMenu: 'Zobacz kartę pierogów', ctaCall: 'Zadzwoń +48 58 727 71 14',
+        boxTitle: 'Informacje praktyczne', lblAddr: 'Adres', lblTel: 'Telefon', lblHours: 'Godziny', valHours: 'Do potwierdzenia przez właściciela', lblOrder: 'Menu online',
+        menuKicker: 'Interaktywny przewodnik', menuTitle: 'Wybierz swój rodzaj pierogów', menuSub: 'Przełącz pomiędzy pierogami pieczonymi z pieca, gotowanymi i deserowymi.',
+        sampleNotice: 'Podgląd przykładowego menu: farsze i oznaczenia alergenów są poglądowe. Właściciel potwierdzi aktualną kartę, liczbę sztuk i ceny.',
+        tabBaked: 'Pieczone z pieca', tabBoiled: 'Gotowane z wody', tabSweet: 'Na słodko',
+        vegFilter: 'Pokaż tylko opcje wegetariańskie (V)', visitTitle: 'Odwiedź nas przy ul. Świętego Ducha 64',
+        visitCopy: 'Tuż obok Bazyliki Mariackiej na Głównym Mieście. Zadzwoń po stolik dla rodziny lub zamów przez Menu.pl.',
+        ctaMaps: 'Google Maps →', mobCall: 'Zadzwoń', mobMap: 'Dojazd', priceTbc: 'Cena do potw.'
+      },
+      de: {
+        heroTitle: 'Handgemachte polnische Pierogi — gebacken, gekocht & süß',
+        heroLead: 'Herzliche Gastfreundschaft in der ul. Świętego Ducha 64. Entdecken Sie knusprige Ofen-Pierogi, klassisch gekochte Teigtaschen und süße Varianten auf Polnisch, Englisch und Deutsch.',
+        ctaMenu: 'Pierogi-Karte ansehen', ctaCall: 'Anrufen +48 58 727 71 14',
+        boxTitle: 'Auf einen Blick', lblAddr: 'Adresse', lblTel: 'Telefon', lblHours: 'Öffnungszeiten', valHours: 'Durch Inhaber zu bestätigen', lblOrder: 'Online-Menü',
+        menuKicker: 'Interaktiver Pierogi-Guide', menuTitle: 'Wählen Sie Ihre Zubereitungsart', menuSub: 'Wählen Sie zwischen knusprig gebackenen, traditionell gekochten oder süßen Pierogi.',
+        sampleNotice: 'Beispielkarte (Konzept-Demo): Füllungen und Allergene sind Platzhalter. Aktuelle Karte und Preise bestätigt der Inhaber.',
+        tabBaked: 'Gebacken (Ofen)', tabBoiled: 'Gekocht (Klassisch)', tabSweet: 'Süße Pierogi',
+        vegFilter: 'Nur vegetarische Optionen anzeigen (V)', visitTitle: 'Besuchen Sie uns in der ul. Świętego Ducha 64',
+        visitCopy: 'Nur wenige Schritte von der Marienkirche entfernt. Rufen Sie direkt für einen Familientisch an oder bestellen Sie über Menu.pl.',
+        ctaMaps: 'Google Maps →', mobCall: 'Anrufen', mobMap: 'Route', priceTbc: 'Preis n. Best.'
+      }
+    };
+
+    let lang = 'en', style = 'baked';
+    const vegCb = document.getElementById('vegOnly');
+    function render() {
+      const list = PIEROGI.filter(p => p.style === style && (!vegCb.checked || p.veg));
+      document.getElementById('pierogiGrid').innerHTML = list.map(p => `
+        <article class="p-card">
+          <div>
+            <h3>${p[lang]}</h3>
+            <p>${p.desc[lang]}</p>
+            <div class="tag-row">
+              ${p.veg ? '<span class="tag veg">V • Vegetarian</span>' : ''}
+              ${p.allergens.map(a => '<span class="tag">' + a + '</span>').join('')}
+            </div>
+          </div>
+          <div class="p-price">${I18N[lang].priceTbc}</div>
+        </article>
+      `).join('') || '<p style="color:var(--muted);">No matching sample items.</p>';
+    }
+    function applyLang(l) {
+      lang = l; document.documentElement.lang = l;
+      document.querySelectorAll('.lang-bar button').forEach(b => b.classList.toggle('active', b.dataset.lang === l));
+      document.querySelectorAll('[data-i18n]').forEach(el => { if (I18N[l][el.dataset.i18n]) el.textContent = I18N[l][el.dataset.i18n]; });
+      render();
+    }
+    document.querySelectorAll('.lang-bar button').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
+    document.querySelectorAll('.style-btn').forEach(b => b.addEventListener('click', () => {
+      style = b.dataset.style;
+      document.querySelectorAll('.style-btn').forEach(x => x.classList.toggle('active', x === b));
+      render();
+    }));
+    vegCb.addEventListener('change', render);
+    applyLang('en');
+  </script>
+</body>
+</html>
