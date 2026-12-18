@@ -1,0 +1,910 @@
+{
+  "meta": {
+    "sourceDate": "2026-06-29",
+    "currency": "PLN",
+    "serviceChargeNote": {
+      "pl": "Do rachunku powyżej 100 PLN doliczana jest 10% opłata serwisowa (na życzenie Gościa może zostać anulowana). Karta alergenów dostępna u obsługi.",
+      "en": "A 10% service charge is added to bills over 100 PLN (removable on request if you are unsatisfied). Allergen guide available from our staff.",
+      "de": "Bei Rechnungen über 100 PLN wird eine Servicegebühr von 10 % hinzugefügt (auf Wunsch stornierbar). Allergenkarte beim Service erhältlich.",
+      "sv": "En serviceavgift på 10 % tillkommer på notor över 100 PLN (kan tas bort på begäran). Allergenlista finns hos personalen."
+    }
+  },
+  "categories": [
+    {
+      "id": "all",
+      "pl": "Cała karta",
+      "en": "Full Carta",
+      "de": "Gesamte Karte",
+      "sv": "Hela menyn"
+    },
+    {
+      "id": "cold",
+      "pl": "Zimne przystawki",
+      "en": "Cold Starters",
+      "de": "Kalte Vorspeisen",
+      "sv": "Kalla förrätter"
+    },
+    {
+      "id": "hot",
+      "pl": "Gorące przystawki",
+      "en": "Hot Starters",
+      "de": "Warme Vorspeisen",
+      "sv": "Varma förrätter"
+    },
+    {
+      "id": "soups",
+      "pl": "Zupy z rondla",
+      "en": "Soups",
+      "de": "Suppen",
+      "sv": "Soppor"
+    },
+    {
+      "id": "fish",
+      "pl": "Z rybackiej sieci",
+      "en": "Baltic Fish",
+      "de": "Aus dem Fischernetz",
+      "sv": "Östersjöfisk"
+    },
+    {
+      "id": "meat",
+      "pl": "Gdańska ława mięsna",
+      "en": "Gdańsk Meat Table",
+      "de": "Danziger Fleischtisch",
+      "sv": "Kötträtter"
+    },
+    {
+      "id": "veg",
+      "pl": "Sałaty i wegetariańskie",
+      "en": "Salads & Veg",
+      "de": "Salate & Vegetarisch",
+      "sv": "Sallader & Veg"
+    },
+    {
+      "id": "desserts",
+      "pl": "Słodkości",
+      "en": "Desserts",
+      "de": "Desserts",
+      "sv": "Desserter"
+    },
+    {
+      "id": "drinks",
+      "pl": "Piwo i trunki",
+      "en": "House Beer & Spirits",
+      "de": "Hausbier & Liköre",
+      "sv": "Husets öl & sprit"
+    }
+  ],
+  "items": [
+    {
+      "id": "cold-1",
+      "cat": "cold",
+      "tags": [
+        "fish",
+        "signature"
+      ],
+      "portion": "70 g / 120 g",
+      "price": "31 / 46 PLN",
+      "name": {
+        "pl": "Śledź z Bałtyku w śmietanie",
+        "en": "Baltic Herring in Sour Cream",
+        "de": "Ostseehering in saurer Sahne",
+        "sv": "Östersjösill i gräddfil"
+      },
+      "desc": {
+        "pl": "Z cebulą i chlebem własnego wypieku podany.",
+        "en": "With crisp onions and our daily house-baked bread.",
+        "de": "Mit Zwiebeln und täglich hausgebackenem Brot serviert.",
+        "sv": "Med lök och vårt dagligen hembakade bröd."
+      }
+    },
+    {
+      "id": "cold-2",
+      "cat": "cold",
+      "tags": [
+        "fish"
+      ],
+      "portion": "70 g / 120 g",
+      "price": "38 / 51 PLN",
+      "name": {
+        "pl": "Tatar z łososia z koprem",
+        "en": "Salmon Tartare with Fresh Dill",
+        "de": "Lachstatar mit frischem Dill",
+        "sv": "Laxtartar med färsk dill"
+      },
+      "desc": {
+        "pl": "Doprawiony ziołami, serwowany z gorącymi grzankami.",
+        "en": "Lightly seasoned and served with warm golden toast.",
+        "de": "Fein gewürzt, serviert mit warmem Toast.",
+        "sv": "Lätt kryddad och serverad med varmt rostat bröd."
+      }
+    },
+    {
+      "id": "cold-3",
+      "cat": "cold",
+      "tags": [
+        "signature"
+      ],
+      "portion": "70 g / 120 g",
+      "price": "41 / 64 PLN",
+      "name": {
+        "pl": "Tradycyjny tatar z wołowiny",
+        "en": "Traditional Polish Beef Tartare",
+        "de": "Traditionelles Rindstatar",
+        "sv": "Traditionell polsk råbiff"
+      },
+      "desc": {
+        "pl": "Z żółtkiem, cebulą, korniszonami i marynowanymi grzybami.",
+        "en": "Hand-chopped beef with egg yolk, onions, gherkins & pickled forest mushrooms.",
+        "de": "Mit Eigelb, Zwiebeln, Gewürzgurken und marinierten Waldpilzen.",
+        "sv": "Med äggula, lök, cornichons och inlagd skogssvamp."
+      }
+    },
+    {
+      "id": "cold-4",
+      "cat": "cold",
+      "tags": [
+        "signature"
+      ],
+      "portion": "100 g / 240 g",
+      "price": "37 / 56 PLN",
+      "name": {
+        "pl": "Deska pasztetów „Staropolskich”",
+        "en": "Old-Polish Pâté Board",
+        "de": "Altpolnische Pastetenplatte",
+        "sv": "Gammelpolsk patébricka"
+      },
+      "desc": {
+        "pl": "Z dzika i borowika z nutą likieru Machandel oraz z kaczki ze śliwką.",
+        "en": "Wild boar & porcini with a hint of Gdańsk Machandel liqueur, plus duck with plum.",
+        "de": "Wildschwein & Steinpilz mit einem Hauch Machandel-Likör sowie Ente mit Pflaume.",
+        "sv": "Vildsvin & karljohan med en ton av Machandel-likör samt anka med plommon."
+      }
+    },
+    {
+      "id": "cold-5",
+      "cat": "cold",
+      "tags": [],
+      "portion": "100 g / 200 g",
+      "price": "30 / 43 PLN",
+      "name": {
+        "pl": "Kromka chleba własnego wypieku ze smalcem",
+        "en": "House-Baked Bread with Artisanal Lard",
+        "de": "Hausgebackenes Brot mit Schmalz",
+        "sv": "Hembakat bröd med kryddat ister"
+      },
+      "desc": {
+        "pl": "Do wyboru: omasta z szynki, wędzonki i śliwek, tradycyjny smalec z cebulą lub smalec piwny z wędzonką.",
+        "en": "Choice of smoked-ham & prune lard, traditional onion lard, or beer lard with smoked meat.",
+        "de": "Wahlweise mit Schinken-Pflaumen-Schmalz, Zwiebelschmalz oder Bierschmalz mit Geräuchertem.",
+        "sv": "Välj mellan rökt skinka & katrinplommon, klassiskt lökister eller ölister med rökt kött."
+      }
+    },
+    {
+      "id": "cold-6",
+      "cat": "cold",
+      "tags": [
+        "signature",
+        "fish"
+      ],
+      "portion": "240 g",
+      "price": "78 PLN",
+      "name": {
+        "pl": "Talerz Portowych Przekąsek Gdańskiego Bowke",
+        "en": "Gdański Bowke Harbour Tasting Board",
+        "de": "Danziger Bowke „Hafensnacks“ Teller",
+        "sv": "Gdański Bowkes hamnbricka"
+      },
+      "desc": {
+        "pl": "Mini tatar wołowy, salceson, pasztety z kaczki i dzika, pieczony indyk oraz śledź matias w oleju z cebulą.",
+        "en": "Mini beef tartare, traditional brawn, duck & wild boar pâtés, roast turkey & matias herring in oil.",
+        "de": "Mini-Rindstatar, Sülze, Enten- & Wildschweinpastete, gebratener Truthahn & Matjeshering in Öl.",
+        "sv": "Miniråbiff, sylta, ank- & vildsvinspaté, ugnsstekt kalkon samt matjessill i olja med lök."
+      }
+    },
+    {
+      "id": "cold-7",
+      "cat": "cold",
+      "tags": [
+        "veg"
+      ],
+      "portion": "300 g",
+      "price": "89 PLN",
+      "name": {
+        "pl": "Deska serów regionalnych",
+        "en": "Board of Regional Cheeses",
+        "de": "Regionale Käseplatte",
+        "sv": "Regional ostbricka"
+      },
+      "desc": {
+        "pl": "Starannie dobrany wybór serów z pomorskich i polskich serowarni.",
+        "en": "Curated selection of regional Pomeranian and Polish farmhouse cheeses.",
+        "de": "Ausgewählte regionale Käsesorten aus Pommern und Polen.",
+        "sv": "Utvalda regionala ostar från Pommern och Polen."
+      }
+    },
+    {
+      "id": "hot-1",
+      "cat": "hot",
+      "tags": [
+        "signature"
+      ],
+      "portion": "200 g / 400 g",
+      "price": "37 / 59 PLN",
+      "name": {
+        "pl": "Bigos „Gdańskiej Mieszczki”",
+        "en": "Gdańsk Townswoman's Bigos Stew",
+        "de": "Bigos nach „Danziger Bürgerin“ Art",
+        "sv": "Gdańsks klassiska bigosgryta"
+      },
+      "desc": {
+        "pl": "Z wielu rodzajów mięs i wędzonek sporządzony, winem zakrapiany.",
+        "en": "Slow-simmered traditional Polish hunter's stew of smoked meats, sauerkraut & red wine.",
+        "de": "Aus vielen Fleischsorten und Geräuchertem langsam geschmort, mit Wein verfeinert.",
+        "sv": "Långkokt polsk jägargryta på rökt kött och surkål, avrundad med vin."
+      }
+    },
+    {
+      "id": "hot-2",
+      "cat": "hot",
+      "tags": [],
+      "portion": "110 g / 80 g",
+      "price": "49 PLN",
+      "name": {
+        "pl": "Wątróbka drobiowa z cebulą i jabłkiem",
+        "en": "Pan-Fried Poultry Liver with Apple & Cranberry",
+        "de": "Gebratene Geflügelleber mit Apfel & Moosbeere",
+        "sv": "Stekt kycklinglever med äpple & tranbär"
+      },
+      "desc": {
+        "pl": "Smażona z cebulą i jabłkiem, sosem żurawinowym skropiona.",
+        "en": "Sautéed with caramelized onions and orchard apple, finished with cranberry reduction.",
+        "de": "Mit Zwiebeln und Apfel gebraten, mit Moosbeerensauce beträufelt.",
+        "sv": "Stekt med lök och äpple, ringlad med tranbärssås."
+      }
+    },
+    {
+      "id": "hot-3",
+      "cat": "hot",
+      "tags": [],
+      "portion": "100 g / 60 g",
+      "price": "48 PLN",
+      "name": {
+        "pl": "Wyborna gdańska kaszanka",
+        "en": "Gdańsk Traditional Black Pudding",
+        "de": "Ausgesuchte Danziger Blutwurst",
+        "sv": "Traditionell Gdańsk-blodkorv"
+      },
+      "desc": {
+        "pl": "Na chutney z czerwonej cebuli i karmelizowanych jabłkach serwowana.",
+        "en": "Served warm over red-onion chutney and caramelized apples.",
+        "de": "Auf rotem Zwiebel-Chutney und karamellisierten Äpfeln serviert.",
+        "sv": "Serverad på rödlökschutney och karamelliserade äpplen."
+      }
+    },
+    {
+      "id": "hot-4",
+      "cat": "hot",
+      "tags": [
+        "veg"
+      ],
+      "portion": "150 g",
+      "price": "39 PLN",
+      "name": {
+        "pl": "Rumiane placki ziemniaczane",
+        "en": "Crispy Golden Potato Pancakes",
+        "de": "Knusprige Kartoffelpuffer",
+        "sv": "Krispiga rårakor"
+      },
+      "desc": {
+        "pl": "Podawane tradycyjnie z cukrem i gęstą śmietaną.",
+        "en": "Crisp-edged traditional potato pancakes served with sour cream and sugar.",
+        "de": "Goldbraun gebacken, klassisch mit saurer Sahne und Zucker serviert.",
+        "sv": "Gyllenstekta potatisplättar serverade klassiskt med gräddfil och socker."
+      }
+    },
+    {
+      "id": "hot-5",
+      "cat": "hot",
+      "tags": [
+        "signature",
+        "fish"
+      ],
+      "portion": "300 g",
+      "price": "79 PLN",
+      "name": {
+        "pl": "Raki duszone w białym winie",
+        "en": "Stewed Crayfish in White Wine & Garlic",
+        "de": "Geschmorte Flusskrebse in Weißwein",
+        "sv": "Vitvinsbräserade kräftor med vitlök"
+      },
+      "desc": {
+        "pl": "W sosie z białym winem, czosnkiem i pietruszką, podane z chrupiącą grzanką.",
+        "en": "Whole crayfish braised in white wine, garlic & fresh parsley, served with crisp toast.",
+        "de": "In Weißwein-Knoblauch-Petersiliensauce geschmort, mit knusprigem Toast.",
+        "sv": "Kräftor bräserade i vitt vin, vitlök och persilja med knaprigt bröd."
+      }
+    },
+    {
+      "id": "hot-6",
+      "cat": "hot",
+      "tags": [
+        "signature"
+      ],
+      "portion": "300 g (4 szt.)",
+      "price": "48 PLN",
+      "name": {
+        "pl": "Pierogi codziennie wyrabiane",
+        "en": "Daily Hand-Kneaded Pierogi (4 pcs)",
+        "de": "Täglich frisch geknetete Piroggen (4 Stk.)",
+        "sv": "Dagligen handgjorda piroger (4 st)"
+      },
+      "desc": {
+        "pl": "Lepione każdego ranka w naszej kuchni — o dzisiejszy smak zapytaj kelnera.",
+        "en": "Kneaded and folded fresh every morning — ask your server for today's seasonal filling.",
+        "de": "Jeden Morgen frisch von Hand zubereitet — fragen Sie Ihren Kellner nach der Tagesfüllung.",
+        "sv": "Handknådade varje morgon — fråga servitören om dagens fyllning."
+      }
+    },
+    {
+      "id": "hot-7",
+      "cat": "hot",
+      "tags": [],
+      "portion": "2 szt.",
+      "price": "48 PLN",
+      "name": {
+        "pl": "Grillowane tradycyjne polskie kiełbasy",
+        "en": "Duo of Grilled Polish Sausages",
+        "de": "Duo gegrillter polnischer Würste",
+        "sv": "Grillad duo av polska korvar"
+      },
+      "desc": {
+        "pl": "Biała parzona oraz wędzona z ziemniakami smażonymi i ogórkiem marynowanym.",
+        "en": "White steamed and smoked sausages with pan-fried potatoes & marinated cucumber.",
+        "de": "Weiße gedämpfte und geräucherte Wurst mit Bratkartoffeln und eingelegter Gurke.",
+        "sv": "Vit ångkokt och rökt korv med stekt potatis och inlagd gurka."
+      }
+    },
+    {
+      "id": "soup-1",
+      "cat": "soups",
+      "tags": [
+        "veg"
+      ],
+      "portion": "300 ml",
+      "price": "34 PLN",
+      "name": {
+        "pl": "Babcina zupa pomidorowa z makaronem",
+        "en": "Grandma's Tomato Soup with Noodles",
+        "de": "Großmutters Tomatensuppe mit Nudeln",
+        "sv": "Mormors tomatsoppa med nudlar"
+      },
+      "desc": {
+        "pl": "Aromatyczna, klasyczna pomidorowa podawana z makaronem.",
+        "en": "Comforting slow-simmered Polish tomato soup served with fine egg noodles.",
+        "de": "Klassische aromatische Tomatensuppe mit feinen Nudeln.",
+        "sv": "Klassisk smakrik tomatsoppa med äggnudlar."
+      }
+    },
+    {
+      "id": "soup-2",
+      "cat": "soups",
+      "tags": [
+        "signature",
+        "fish"
+      ],
+      "portion": "300 ml",
+      "price": "39 PLN",
+      "name": {
+        "pl": "Zupa rybna z łososia bałtyckiego",
+        "en": "Gdańsk Fishermen's Baltic Salmon Soup",
+        "de": "Ostseelachssuppe nach Danziger Fischerart",
+        "sv": "Gdańsk-fiskarnas östersjölaxsoppa"
+      },
+      "desc": {
+        "pl": "Gotowana według receptury „Gdańskich Rybaków”.",
+        "en": "Rich harbour fish broth crafted after the historic Gdańsk Fishermen's recipe.",
+        "de": "Nach traditionellem Rezept der Danziger Fischer gekocht.",
+        "sv": "Mustig fisksoppa lagad enligt Gdańsk-fiskarnas traditionella recept."
+      }
+    },
+    {
+      "id": "soup-3",
+      "cat": "soups",
+      "tags": [
+        "signature"
+      ],
+      "portion": "300 ml",
+      "price": "39 PLN",
+      "name": {
+        "pl": "Żurek staropolski",
+        "en": "Old-Polish Sour Rye Żurek",
+        "de": "Altpolnische Sauermehlsuppe (Żurek)",
+        "sv": "Gammelpolsk surrågsoppa (Żurek)"
+      },
+      "desc": {
+        "pl": "Na wędzonce gotowany, z jajem, białą kiełbasą i świeżym chrzanem.",
+        "en": "Simmered on smoked meat with boiled egg, white sausage & freshly grated horseradish.",
+        "de": "Auf Geräuchertem gekocht, mit Ei, Weißwurst und frisch geriebenem Meerrettich.",
+        "sv": "Kokt på rökt kött med ägg, vit korv och riven pepparrot."
+      }
+    },
+    {
+      "id": "soup-4",
+      "cat": "soups",
+      "tags": [
+        "veg"
+      ],
+      "portion": "300 ml",
+      "price": "34 PLN",
+      "name": {
+        "pl": "Chłodnik",
+        "en": "Traditional Polish Cold Soup (Chłodnik)",
+        "de": "Traditionelle polnische Kaltschale",
+        "sv": "Traditionell kall polsk soppa (Chłodnik)"
+      },
+      "desc": {
+        "pl": "Orzeźwiający, klasyczny chłodnik podawany na zimno.",
+        "en": "Refreshing chilled seasonal Polish soup.",
+        "de": "Erfrischende, klassisch kalt servierte Suppe.",
+        "sv": "Uppfriskande klassisk kall polsk soppa."
+      }
+    },
+    {
+      "id": "fish-1",
+      "cat": "fish",
+      "tags": [
+        "fish"
+      ],
+      "portion": "300 g / 200 g",
+      "price": "65 PLN",
+      "name": {
+        "pl": "Flądra z patelni z masłem ziołowym",
+        "en": "Pan-Fried Baltic Flounder",
+        "de": "Gebratene Ostseeflunder mit Kräuterbutter",
+        "sv": "Stekt östersjöflundra med örtsmör"
+      },
+      "desc": {
+        "pl": "Podana z masłem ziołowym, ziemniakiem smażonym oraz świeżą sałatą.",
+        "en": "Crisp pan-fried flounder finished with herb butter, fried potatoes & garden salad.",
+        "de": "Mit Kräuterbutter, Bratkartoffeln und frischem Salat serviert.",
+        "sv": "Krispstekt flundra med örtsmör, stekt potatis och färsk sallad."
+      }
+    },
+    {
+      "id": "fish-2",
+      "cat": "fish",
+      "tags": [
+        "signature",
+        "fish"
+      ],
+      "portion": "150 g / 200 g",
+      "price": "76 PLN",
+      "name": {
+        "pl": "Złocisty dorsz na sposób „kaszubski”",
+        "en": "Kashubian-Style Golden Baltic Cod",
+        "de": "Goldener Dorsch nach „kaschubischer Art“",
+        "sv": "Kasjubisk gyllenstekt östersjötorsk"
+      },
+      "desc": {
+        "pl": "W wiórkach ziemniaczanych panierowany, na sosie warzywnym z sałatą i ziemniakami z patelni.",
+        "en": "Cod fillet crusted in crisp shredded potatoes over vegetable sauce with pan-fried potatoes & salad.",
+        "de": "In Kartoffelraspeln knusprig paniert, auf Gemüsesauce mit Salat und Bratkartoffeln.",
+        "sv": "Torskfilé panerad i krispig riven potatis på grönsakssås med stekt potatis och sallad."
+      }
+    },
+    {
+      "id": "fish-3",
+      "cat": "fish",
+      "tags": [
+        "fish"
+      ],
+      "portion": "200 g / 200 g",
+      "price": "78 PLN",
+      "name": {
+        "pl": "Pstrąg z pieca z masłem ziołowym",
+        "en": "Oven-Baked Trout with Herb Butter",
+        "de": "Gebackene Forelle mit Kräuterbutter",
+        "sv": "Ugnsbakad öring med örtsmör"
+      },
+      "desc": {
+        "pl": "Z grillowanymi warzywami i ziemniakiem z patelni.",
+        "en": "Whole oven-roasted trout with aromatic herb butter, grilled vegetables & pan-fried potatoes.",
+        "de": "Mit Kräuterbutter, Grillgemüse und Bratkartoffeln aus der Pfanne.",
+        "sv": "Ugnsbakad öring med örtsmör, grillade grönsaker och stekt potatis."
+      }
+    },
+    {
+      "id": "fish-4",
+      "cat": "fish",
+      "tags": [
+        "fish"
+      ],
+      "portion": "150 g / 200 g",
+      "price": "85 PLN",
+      "name": {
+        "pl": "Okoń smażony w ziołach",
+        "en": "Herb-Fried Perch",
+        "de": "Gebratener Barsch in Kräutern",
+        "sv": "Örtstekt abborre"
+      },
+      "desc": {
+        "pl": "Z puree ziemniaczanym, smażoną marchwią i fasolką szparagową.",
+        "en": "Delicate herb-seared perch with velvety mashed potatoes, sautéed carrots & green beans.",
+        "de": "Mit Kartoffelpüree, gebratenen Karotten und grünen Bohnen.",
+        "sv": "Örtstekt abborre med potatispuré, smörslungade morötter och haricots verts."
+      }
+    },
+    {
+      "id": "meat-1",
+      "cat": "meat",
+      "tags": [],
+      "portion": "120 g / 250 g",
+      "price": "64 PLN",
+      "name": {
+        "pl": "Grillowana pierś z kurczaka w sosie winnym",
+        "en": "Grilled Chicken Breast in Wine Sauce",
+        "de": "Gegrillte Hähnchenbrust in Weinsauce",
+        "sv": "Grillad kycklingfilé i vinsås"
+      },
+      "desc": {
+        "pl": "Z młodym szpinakiem, puree ziemniaczanym i sałatą z ziarnami.",
+        "en": "With baby spinach, creamy mashed potatoes & toasted-seed salad.",
+        "de": "Mit Babyspinat, Kartoffelpüree und Salat mit gerösteten Kernen.",
+        "sv": "Med babyspenat, potatispuré och frösallad."
+      }
+    },
+    {
+      "id": "meat-2",
+      "cat": "meat",
+      "tags": [],
+      "portion": "160 g / 200 g",
+      "price": "77 PLN",
+      "name": {
+        "pl": "Pokaźny sznycel z szynki wieprzowej z jajem",
+        "en": "Hearty Pork Schnitzel with Fried Egg",
+        "de": "Großes Schweineschnitzel mit Spiegelei",
+        "sv": "Rejäl fläskschnitzel med stekt ägg"
+      },
+      "desc": {
+        "pl": "Z ziemniakami gotowanymi i tradycyjną mizerią serwowany.",
+        "en": "Golden pork-ham schnitzel topped with a fried egg, boiled potatoes & creamy cucumber mizeria.",
+        "de": "Mit gekochten Kartoffeln und klassischem Gurkensalat in Sahne.",
+        "sv": "Gyllenstekt schnitzel toppad med stekt ägg, kokt potatis och krämig gurksallad."
+      }
+    },
+    {
+      "id": "meat-3",
+      "cat": "meat",
+      "tags": [
+        "signature"
+      ],
+      "portion": "200 g",
+      "price": "84 PLN",
+      "name": {
+        "pl": "„Specjał Żeglarzy” — żeberka pieczone",
+        "en": "“Sailors' Delicacy” Roasted Pork Ribs",
+        "de": "„Segler-Spezialität“ — Gebackene Rippchen",
+        "sv": "”Sjömännens specialitet” — Ugnsbakade revben"
+      },
+      "desc": {
+        "pl": "Ze złocistymi kopytkami i słodko-kwaśną kapustą na wędzonce wolno gotowaną.",
+        "en": "Slow-roasted ribs with golden pan-browned kopytka dumplings & smoked-bacon sweet-and-sour cabbage.",
+        "de": "Mit goldbraunen Kartoffelklößen und süß-saurem Kohl auf Räucherspeck.",
+        "sv": "Långbakade revben med gyllene kopytka-dumplings och bräserad surkål med rökt fläsk."
+      }
+    },
+    {
+      "id": "meat-4",
+      "cat": "meat",
+      "tags": [
+        "signature"
+      ],
+      "portion": "300 g / 250 g",
+      "price": "86 PLN",
+      "name": {
+        "pl": "Golonka pieczona piwem podlana",
+        "en": "Beer-Braised Roasted Pork Knuckle",
+        "de": "In Bier gebackenes Eisbein",
+        "sv": "Ölbräserad ugnsbakad fläsklägg"
+      },
+      "desc": {
+        "pl": "Na puree ziemniaczanym ze słodko-kwaśną kapustą na wędzonce gotowaną.",
+        "en": "Slow-roasted in local beer over mashed potatoes & smoked sweet-and-sour cabbage.",
+        "de": "Mit Bier übergossen, auf Kartoffelpüree und süß-saurem Sauerkraut.",
+        "sv": "Långbakad i lokalt öl på potatispuré med rökt sötsur kål."
+      }
+    },
+    {
+      "id": "meat-5",
+      "cat": "meat",
+      "tags": [
+        "signature"
+      ],
+      "portion": "140 g / 200 g",
+      "price": "86 PLN",
+      "name": {
+        "pl": "Boczek z dzika w sosie demi-glace",
+        "en": "Wild Boar Belly in Demi-Glace",
+        "de": "Wildschweinspeck in Demi-Glace-Sauce",
+        "sv": "Vildsvinssida i demi-glace"
+      },
+      "desc": {
+        "pl": "Z puree ziemniaczanym i sałatą z pomidorami, rzodkiewką i szczypiorkiem w śmietanie.",
+        "en": "Tender wild boar belly in rich demi-glace with potato purée & tomato-radish-chive cream salad.",
+        "de": "Mit Kartoffelpüree sowie Salat mit Tomaten, Radieschen und Schnittlauch in Sahnesauce.",
+        "sv": "Mör vildsvinssida i fyllig demi-glace med potatispuré och tomat-rädisa-gräslökssallad."
+      }
+    },
+    {
+      "id": "meat-6",
+      "cat": "meat",
+      "tags": [
+        "signature"
+      ],
+      "portion": "180 g / 200 g",
+      "price": "139 PLN",
+      "name": {
+        "pl": "Marynowany antrykot wołowy z nutą Highland Park",
+        "en": "Herb-Marinated Beef Entrecôte (Highland Park Sauce)",
+        "de": "Mariniertes Rinderentrecôte mit Highland Park Sauce",
+        "sv": "Örtmarinerad entrecôte med Highland Park-sås"
+      },
+      "desc": {
+        "pl": "W ziołach z sosem z nutą whiskey Highland Park, grillowanymi warzywami i pieczonymi ziemniakami.",
+        "en": "Herb-marinated ribeye with Highland Park single-malt sauce, grilled vegetables & roasted potatoes.",
+        "de": "Mit Sauce mit einer Note Highland Park Whiskey, Grillgemüse und Bratkartoffeln.",
+        "sv": "Örtmarinerad entrecôte med Highland Park-whiskysås, grillade grönsaker och ugnsrostad potatis."
+      }
+    },
+    {
+      "id": "veg-1",
+      "cat": "veg",
+      "tags": [],
+      "portion": "250 ml",
+      "price": "51 PLN",
+      "name": {
+        "pl": "Kruche sałaty z wątróbką drobiową i winogronami",
+        "en": "Crisp Greens with Poultry Liver & Caramelized Grapes",
+        "de": "Knackiger Salat mit Hühnerleber & karamellisierten Trauben",
+        "sv": "Krispig sallad med kycklinglever & karamelliserade druvor"
+      },
+      "desc": {
+        "pl": "Z pomidorkami cherry, orzechami włoskimi, cytrynową oliwą i pieczywem czosnkowym.",
+        "en": "With cherry tomatoes, walnuts, lemon olive oil & warm garlic bread.",
+        "de": "Mit Cherrytomaten, Walnüssen, Zitronen-Vinaigrette und Knoblauchbrot.",
+        "sv": "Med körsbärstomater, valnötter, citronolja och vitlöksbröd."
+      }
+    },
+    {
+      "id": "veg-2",
+      "cat": "veg",
+      "tags": [
+        "veg"
+      ],
+      "portion": "250 g",
+      "price": "54 PLN",
+      "name": {
+        "pl": "Sałata z kozim serem i sosem malinowym",
+        "en": "Goat Cheese Salad with Raspberry Dressing",
+        "de": "Salat mit Ziegenkäse & Himbeersauce",
+        "sv": "Getostsallad med hallondressing"
+      },
+      "desc": {
+        "pl": "Ze świeżym ogórkiem, czerwoną cebulą, prażoną dynią i pieczywem czosnkowym.",
+        "en": "With cucumber, red onion, toasted pumpkin seeds, raspberry sauce & garlic bread.",
+        "de": "Mit Gurke, roter Zwiebel, gerösteten Kürbiskernen und Knoblauchbrot.",
+        "sv": "Med färsk gurka, rödlök, rostade pumpakärnor och vitlöksbröd."
+      }
+    },
+    {
+      "id": "veg-3",
+      "cat": "veg",
+      "tags": [],
+      "portion": "250 g",
+      "price": "54 PLN",
+      "name": {
+        "pl": "Sałata z kurczakiem i bekonem",
+        "en": "Chicken & Bacon Tavern Salad",
+        "de": "Hähnchen-Speck-Salat",
+        "sv": "Kyckling- & baconsallad"
+      },
+      "desc": {
+        "pl": "Na sosie jogurtowo-majonezowym z pomidorkami cherry, grzanką i pieczywem czosnkowym.",
+        "en": "With yogurt-mayo dressing, cherry tomatoes, crisp bacon, crouton & garlic bread.",
+        "de": "In Joghurt-Mayo-Soße mit Cherrytomaten, Schinkenspeck, Toast und Knoblauchbrot.",
+        "sv": "Med yoghurt-majonnässås, körsbärstomater, knaprigt bacon och vitlöksbröd."
+      }
+    },
+    {
+      "id": "veg-4",
+      "cat": "veg",
+      "tags": [
+        "veg"
+      ],
+      "portion": "260 g",
+      "price": "61 PLN",
+      "name": {
+        "pl": "Kotleciki z kaszy gryczanej na emulsji z marchwi",
+        "en": "Buckwheat Cutlets on Carrot Emulsion",
+        "de": "Buchweizenkoteletts auf Karottenemulsion",
+        "sv": "Bovetebiffar på morotsemulsion"
+      },
+      "desc": {
+        "pl": "Ze smażonymi warzywami w sosie pomidorowym podane.",
+        "en": "Savoury Polish buckwheat medallions with sautéed vegetables in rich tomato sauce.",
+        "de": "Mit gebratenem Gemüse in aromatischer Tomatensauce serviert.",
+        "sv": "Smakrika bovetebiffar med stekta grönsaker i tomatsås."
+      }
+    },
+    {
+      "id": "veg-5",
+      "cat": "veg",
+      "tags": [
+        "veg",
+        "signature"
+      ],
+      "portion": "300 g",
+      "price": "61 PLN",
+      "name": {
+        "pl": "Pieczony kalafior z grzybami z kaszubskich lasów",
+        "en": "Roasted Cauliflower with Kashubian Forest Mushrooms",
+        "de": "Gebackener Blumenkohl mit kaschubischen Waldpilzen",
+        "sv": "Ugnsrostad blomkål med kasjubisk skogssvamp"
+      },
+      "desc": {
+        "pl": "W sosie śmietanowym z karmelizowanym orzechem włoskim.",
+        "en": "Oven-roasted cauliflower finished with wild Kashubian mushroom cream & caramelized walnuts.",
+        "de": "Mit feiner Sahnesauce und karamellisierten Walnüssen serviert.",
+        "sv": "Serverad med krämig skogssvampssås och karamelliserade valnötter."
+      }
+    },
+    {
+      "id": "des-1",
+      "cat": "desserts",
+      "tags": [
+        "veg",
+        "signature"
+      ],
+      "portion": "160 g",
+      "price": "36 PLN",
+      "name": {
+        "pl": "Jabłka z sadu w domowej szarlotce",
+        "en": "Home-Baked Orchard Apple Pie with Ice Cream",
+        "de": "Hausgebackener Apfelkuchen mit Eis",
+        "sv": "Hembakad äppelpaj med glass"
+      },
+      "desc": {
+        "pl": "Ciepła szarlotka z jabłek z sadu podana z gałką lodów.",
+        "en": "Warm Polish szarlotka baked with orchard apples and served with vanilla ice cream.",
+        "de": "Warmer hausgebackener Apfelkuchen aus dem Obstgarten, mit Eis serviert.",
+        "sv": "Varm polsk äppelpaj bakad på trädgårdsäpplen, serverad med glass."
+      }
+    },
+    {
+      "id": "des-2",
+      "cat": "desserts",
+      "tags": [
+        "veg"
+      ],
+      "portion": "140 g",
+      "price": "39 PLN",
+      "name": {
+        "pl": "Ciasto czekoladowe z sorbetem malinowym",
+        "en": "Rich Chocolate Cake with Raspberry Sorbet",
+        "de": "Schokoladenkuchen mit Himbeersorbet",
+        "sv": "Chokladkaka med hallonsorbet"
+      },
+      "desc": {
+        "pl": "Z owocami sezonowymi i orzeźwiającym sorbetem malinowym.",
+        "en": "Served with seasonal fruit and bright raspberry sorbet.",
+        "de": "Mit jahreszeitlichen Früchten und erfrischendem Himbeersorbet.",
+        "sv": "Med säsongens frukter och frisk hallonsorbet."
+      }
+    },
+    {
+      "id": "des-3",
+      "cat": "desserts",
+      "tags": [
+        "veg"
+      ],
+      "portion": "160 g",
+      "price": "36 PLN",
+      "name": {
+        "pl": "Wiejski twaróg w serniku",
+        "en": "Farmhouse Curd Cheesecake",
+        "de": "Käsekuchen aus Bio-Weißkäse",
+        "sv": "Gårdscheesecake på färskost"
+      },
+      "desc": {
+        "pl": "Domowy sernik z wiejskiego twarogu sosem malinowym polany.",
+        "en": "Traditional home-baked Polish cheesecake drizzled with raspberry coulis.",
+        "de": "Hausgebackener Käsekuchen mit fruchtiger Himbeersauce.",
+        "sv": "Traditionell hembakad polsk ostkaka med hallonsås."
+      }
+    },
+    {
+      "id": "des-4",
+      "cat": "desserts",
+      "tags": [
+        "veg"
+      ],
+      "portion": "100 g",
+      "price": "33 PLN",
+      "name": {
+        "pl": "Wybór lodów z owocami i wiejską śmietaną",
+        "en": "Ice Cream Selection with Fruit & Farmhouse Cream",
+        "de": "Eisauswahl mit Früchten & Sahne vom Bauernhof",
+        "sv": "Glassurval med frukt & gårdsgrädde"
+      },
+      "desc": {
+        "pl": "Podawany ze świeżymi owocami i bitą śmietaną wiejską.",
+        "en": "Assorted scoops topped with fresh seasonal fruit and whipped farmhouse cream.",
+        "de": "Auswahl an Eissorten mit frischen Früchten und geschlagener Bauernhofsahne.",
+        "sv": "Utvalda glasskulor med färsk frukt och vispad gårdsgrädde."
+      }
+    },
+    {
+      "id": "drk-1",
+      "cat": "drinks",
+      "tags": [
+        "signature"
+      ],
+      "portion": "Z beczki / On Tap",
+      "price": "Karta baru",
+      "name": {
+        "pl": "Piwo „Gdański Bowke” — naturalne, niepasteryzowane",
+        "en": "“Gdański Bowke” House Unpasteurized Craft Beer",
+        "de": "Hausbier „Gdański Bowke“ — naturtrüb & unpasteurisiert",
+        "sv": "Husets öl ”Gdański Bowke” — opastöriserad hantverksöl"
+      },
+      "desc": {
+        "pl": "Warzone specjalnie dla naszej karczmy przez mały, rodzinny browar wg wielowiekowych receptur gdańskich piwowarów.",
+        "en": "Brewed exclusively for our tavern by a small family brewery following centuries-old Gdańsk brewing craft.",
+        "de": "Exklusiv für unsere Karczma von einer kleinen Familienbrauerei nach jahrhundertealten Danziger Rezepten gebraut.",
+        "sv": "Bryggd exklusivt för vår krog av ett litet familjebryggeri enligt månghundraåriga Gdańsk-traditioner."
+      }
+    },
+    {
+      "id": "drk-2",
+      "cat": "drinks",
+      "tags": [
+        "signature"
+      ],
+      "portion": "Gdańska legenda",
+      "price": "Karta baru",
+      "name": {
+        "pl": "Goldwasser & praliny z likierem Goldwasser",
+        "en": "Gdańsk Goldwasser & Goldwasser Chocolate Pralines",
+        "de": "Danziger Goldwasser & Goldwasser-Pralinen",
+        "sv": "Gdańsk Goldwasser & Goldwasser-praliner"
+      },
+      "desc": {
+        "pl": "Słynny gdański likier ziołowy z płatkami złota oraz wyborne praliny wypełnione likierem Goldwasser.",
+        "en": "Gdańsk's iconic herbal liqueur with 23k gold leaf, alongside our signature Goldwasser-filled chocolate pralines.",
+        "de": "Der berühmte Danziger Kräuterlikör mit echtem Blattgold sowie feine Pralinen mit Goldwasser-Füllung.",
+        "sv": "Gdańsks berömda örtlikör med bladguld samt våra exklusiva chokladpraliner fyllda med Goldwasser."
+      }
+    },
+    {
+      "id": "drk-3",
+      "cat": "drinks",
+      "tags": [
+        "signature"
+      ],
+      "portion": "Trunek portowy",
+      "price": "Karta baru",
+      "name": {
+        "pl": "Gdański Machandel & piwa regionalne",
+        "en": "Traditional Gdańsk Machandel & Regional Craft Beers",
+        "de": "Traditioneller Danziger Machandel & Regionalbiere",
+        "sv": "Traditionell Gdańsk Machandel & regionala ölsorter"
+      },
+      "desc": {
+        "pl": "Historyczny jałowcowy trunek gdańskich bówków oraz starannie dobrane piwa z pomorskich browarów i wybrane wina.",
+        "en": "The historic juniper spirit of Gdańsk's harbour rogues, plus Pomeranian craft beers and curated wines.",
+        "de": "Der historische Wacholder-Tropfen der Danziger Bowkes sowie erlesene Biere aus regionalen Brauereien und Weine.",
+        "sv": "Den historiska enbärsspriten från Gdańsks hamnkvarter samt regionala pommerska ölsorter och utvalda viner."
+      }
+    }
+  ]
+}
